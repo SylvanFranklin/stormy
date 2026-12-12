@@ -1,0 +1,61 @@
+name,Gift/Commod,count,gold,gold sub,red,red sub,black,black sub,alliance categ,fame 1,fame 2,fame 3,fame 4,fame*quant,sub-ring,ability-text,non-fungible,TYPE,unused-22,cargo-type,Weapone Exhaust Rate,Weapon Damage Bonus,backs
+CANAANITE GOD,U,1,1,1,0,0,0,0,Knowledge and Ritual,4,,,,2,n,,,,,M,,,SIMPLE CLOTH
+MUSIC GIRLS,U,1,0,0,1,1,0,0,Knowledge and Ritual,4,,,,4,n,,,,,M,,,FRUITS
+STONE SCEPTER,U,1,1,1,0,0,0,0,Knowledge and Ritual,3,,,,2,n,,,,,M,,,VESSEL RED
+LYRE,U,1,1,1,0,0,0,0,Knowledge and Ritual,3,,,,2,n,,,,,L,,,VESSEL BLUE TWO
+BALANCE,U,1,1,1,0,0,0,0,Knowledge and Ritual,2,,,,0,n,"Once per turn while at Palace you may choose one gift to exchange with a gift from of the same weight. When you have drawn such a gift, you choose if you want to make the exchange.",,,,L,,,GLASS INGOTS
+STAND,U,1,1,1,0,0,0,0,Knowledge and Ritual,3,,,,3,n,,,,,L,,,RHYTON
+STATUE,U,1,1,1,0,0,0,0,Knowledge and Ritual,3,,,,2,n,,,,,L,,,SIMPLE CLOTH
+TABLET,U,1,1,1,0,0,0,0,Knowledge and Ritual,2,,,,1,n,Score all monopolies as if you had an extra gift in the series (still maxing out at 4).,,,,L,,,GLASS INGOTS
+OSTRICH EGG,C,2,1,2,0,0,0,0,Knowledge and Ritual,3,5,,,4,n,,,,,M,,,"BRACELET, TRIPOD ONE"
+TORTOISE SHELL,G,2,0,0,1,1,0,0,Knowledge and Ritual,2,,,,2,n,,,,,M,,,"RHYTON, VESSEL RED"
+NEPENTHE,C,3,0,0,1,3,0,0,Knowledge and Ritual,3,7,12,,9,n,,,,,TGM,,,"Sea People, Sea People, Sea People"
+LAPIS LAZULI CYLINDER SEAL,U,1,1,1,0,0,0,0,Knowledge and Ritual,3,,,,2,n,,,,,L,,,RHYTON
+VESSEL SILVER,C,2,0,0,1,2,0,0,Knowledge and Ritual,3,7,,,6,n,,,,,TGM,,,"Sea People, Sea People"
+SPICES,C,3,0,0,1,3,0,0,Knowledge and Ritual,3,7,12,,9,n,,,,,TGM,,,"Sea People, Sea People, Sea People"
+AXE,U,1,1,1,0,0,0,0,Knowledge and Ritual,2,,,,2,w,,,,,L,,,GLASS INGOTS
+RESIN,C,3,0,0,1,3,0,0,Knowledge and Ritual,3,6,9,,6,n,,,,,TGM,,,"GREAVES, TRIPOD TWO, GOLD CHALICE"
+BEES,U,1,1,1,0,0,0,0,Luxury Unique,3,,,,3,n,,,,,L,,,RHYTON
+BRACELET,U,1,1,1,0,0,0,0,Luxury Unique,3,,,,3,n,,,,,L,,,OSTRICH EGG
+CARNELIAN BEADS,U,1,1,1,0,0,0,0,Luxury Unique,2,,,,2,n,,,,,L,,,KANTHAROS
+TRIPOD ONE,U,1,1,1,0,0,0,0,Luxury Unique,3,,,,3,n,,,,,L,,,OSTRICH EGG
+TRIPOD TWO,U,1,1,1,0,0,0,0,Luxury Unique,3,,,,3,n,,,,,L,,,RESIN
+EARRINGS,U,1,1,1,0,0,0,0,Luxury Unique,2,,,,2,n,,,,,L,,,KANTHAROS
+GOLD CHALICE,U,1,1,1,0,0,0,0,Luxury Unique,3,,,,3,n,,,,,L,,,RESIN
+GOLD RHYTON,U,1,1,1,0,0,0,0,Luxury Unique,3,,,,3,n,,,,,L,,,AMPHORA THREE
+IVORY DUCK,U,1,1,1,0,0,0,0,Luxury Unique,2,,,,2,n,,,,,L,,,LEKYTHION
+JEWELRY,U,1,1,1,0,0,0,0,Luxury Unique,2,,,,2,n,,,,,L,,,KANTHAROS
+SCARAB OF NEFERTITI,U,1,1,1,0,0,0,0,Luxury Unique,2,,,,2,n,,,,,L,,,LEKYTHION
+SYMPOSIUM BOWL,U,2,1,2,0,0,0,0,Luxury Unique,3,,,,6,n,,,,,L,,,"FRUITS, Sea People"
+VESSEL BLUE,U,1,1,1,0,0,0,0,Luxury Unique,2,,,,2,n,,,,,L,,,LEKYTHION
+SHIELD,U,2,1,1,0,0,0,0,Military,2,,,,2,r,,,,,L,,,"VESSEL BLUE TWO, RHYTON"
+SWORD,U,1,1,1,0,0,0,0,Military,2,,,,2,w,,,,,L,,,CLOTH
+UNCOMMON THORAX,U,1,1,1,0,0,0,0,Military,3,,,,3,a,,,,,L,,,Sea People
+GREAVES,U,1,1,1,0,0,0,0,Military,2,,,,2,a,,,,,L,,,RESIN
+HELMET,U,1,1,1,0,0,0,0,Military,2,,,,2,a,,,,,L,,,CLOTH
+IRON KNIFE,U,1,1,1,0,0,0,0,Military,1,,,,1,w,,,,,L,,,SIMPLE CLOTH
+SILVER-HILTED SWORD,U,1,1,1,0,0,0,0,Military,3,,,,3,w,,,,,L,,,Sea People
+SWORDS,U,1,1,1,0,0,0,0,Military,3,,,,3,w,,,,,L,,,Sea People
+COMMON THORAX,U,1,1,1,0,0,0,0,Military,2,,,,2,a,,,,,L,,,CLOTH
+UNCOMMON SPEAR,U,2,1,2,0,0,0,0,Military,2,,,,4,w,,,,,L,,,"VESSEL BLUE TWO, CLOTH"
+COPPER INGOT,C,6,0,0,0,0,1,6,Military,2,5,9,14,12,n,Multiply final Tin fame x Copper fame.,,,,TGH,,,"Sea People, Sea People, Sea People, Sea People, Sea People, Sea People"
+TIN INGOT,C,3,0,0,0,0,1,3,Military,3,6,10,,9,n,Multiply final Tin fame x Copper fame,,,,TGH,,,"Sea People, Sea People, Sea People"
+ROPE,O,2,0,0,1,2,0,0,Military,0,,,,0,n,Discard to repair one ship damage,,,,M,,,"SIMPLE CLOTH, FRUITS"
+CEDAR,C,3,0,0,0,0,1,3,Military,3,7,12,,9,n,,,,,TGH,,,"Sea People, Sea People, Sea People"
+FRUITS,C,5,0,0,1,4,0,0,Foodstuffs,2,4,6,8,4,n,,,,,TGH,,,"MUSIC GIRLS, SYMPOSIUM BOWL, ROPE, Sea People, Sea People"
+VESSEL RED,C,5,0,0,0,0,1,4,Foodstuffs,2,4,7,10,4,n,,,,,TGH,,,"STONE SCEPTER, TORTOISE SHELL, Sea People, Sea People, Sea People"
+AMPHORA THREE,C,5,0,0,0,0,1,4,Foodstuffs,2,3,5,8,4,n,,,,,TGH,,,"GOLD RHYTON, Sea People, Sea People, Sea People, Sea People"
+RHYTON,C,5,0,0,0,0,1,4,Foodstuffs,2,3,6,10,4,,,,,,TGH,,,"STAND, TORTOISE SHELL, LAPIS LAZULI CYLINDER SEAL, BEES, SHIELD"
+KANTHAROS,C,3,0,1,3,0,0,0,Luxury Industrial,2,5,9,,6,n,,,,,TGM,,,"CARNELIAN BEADS, EARRINGS, JEWELRY"
+CLOTH,C,4,0,0,1,4,0,0,Luxury Industrial,2,5,9,14,8,n,,,,,TGM,,,"SWORD, HELMET, COMMON THORAX, UNCOMMON SPEAR"
+LEKYTHION,C,3,0,0,1,3,0,0,Luxury Industrial,2,5,9,,6,n,,,,,TGM,,,"IVORY DUCK, SCARAB OF NEFERTITI, VESSEL BLUE"
+VESSEL BLUE TWO,C,3,0,0,1,3,0,0,Luxury Industrial,2,5,9,,6,n,,,,,TGM,,,"LYRE, SHIELD, UNCOMMON SPEAR"
+EBONY,C,2,0,0,0,0,1,2,Luxury Industrial,4,9,,,8,n,,,,,TGH,,,"Sea People, Sea People"
+GOLD,C,4,0,0,0,0,1,4,Luxury Industrial,4,9,15,22,16,n,,,,,TGH,,,"Sea People, Sea People, Sea People, Sea People"
+GLASS INGOTS,C,3,0,0,1,3,0,0,Luxury Industrial,3,7,12,,9,n,,,,,TGM,,,"BALANCE, TABLET, AXE"
+SIMPLE CLOTH,C,4,0,0,1,4,0,0,Luxury Industrial,1,3,6,10,4,n,,,,,TGM,,,"CANAANITE GOD, STATUE, IRON KNIFE, ROPE"
+IVORY RAW,C,3,0,0,1,3,0,0,Luxury Industrial,4,9,15,,12,n,,,,,TGM,,,"Sea People, Sea People, Sea People"
+CAT,O,1,1,1,0,0,0,0,,2,,,,2,n,If you would receive the rats gift draw a new gift intead.,,,,M,,,BABOON
+RATS,O,2,0,0,1,2,0,0,,0,,,,0,n,"Rats must be stowed, and cannot be intentionally discarded. Rats must be the last storage area sacrificed to Ship Damage.",x,,,M,,,"RATS, RATS"
+GOAT,G,3,0,0,1,3,0,0,,0/3*,,,,,n,Counts as 3 for drawing Theme Cards,,,,M,,,"Sea People, Sea People, Sea People"
+BABOON,0,1,,,,,,,Knowledge and Ritual,8,,,,,,,,,,,,,

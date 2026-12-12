@@ -1,0 +1,9 @@
+{
+  "1,2": {"sea": "lykion-pelagos"},
+  "2,2": {"sea": "lykion-pelagos"},
+  "10,12": {"shade": "light"},
+  "12,13": {"shade": "light"},
+  "13,10": {"shade": "dark"},
+  "14,13": {"shade": "light"},
+  "17,12": {"shade": "light"}
+}

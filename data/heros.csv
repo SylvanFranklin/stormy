@@ -1,0 +1,8 @@
+name,title,ability-name,diplomacy,sack-palace,diplomacy-gifts,hospitality-gifts,sack-gifts,custom-ability
+Odysseus,Man of Twists and Turns,Crafty,,,,,,Draw an extra theme card when you voyage.
+Menelaos,Jilted Tryhard,Charismatic,,,,2,,
+Talthybius,Herald of the Acheans,Diplomacy,1,,3,,,
+Paris,Treacherous Guest,Treacherous,,,,,1,"Start with six gifts, a random Helen, Master Shipwork, and Night Attack."
+Agapenor,Arcadian Migration Leader,Husband Material,1,,,,,"When you establish a New Foundation, search the Gift Pool for three Sea Peoples and add them."
+Teukros,Exiled Veteran,Sea Peoples Coalition Leader,1,1,,,,
+Dmetor,Ruthless Achaean Warlord,Intimidation,-1,2,,1,,

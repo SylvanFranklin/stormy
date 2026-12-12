@@ -1,0 +1,171 @@
+{
+  "/cards/theme/001-begging-off.webp": [
+    "diplomacy"
+  ],
+  "/cards/theme/002-a-caution-to-all.webp": [
+    "diplomacy"
+  ],
+  "/cards/theme/003-famine-relief.webp": [
+    "diplomacy"
+  ],
+  "/cards/theme/004-famine-relief.webp": [
+    "diplomacy"
+  ],
+  "/cards/theme/005-military-aid.webp": [
+    "diplomacy"
+  ],
+  "/cards/theme/006-military-aid.webp": [
+    "diplomacy"
+  ],
+  "/cards/theme/007-diplomatic-marriage.webp": [
+    "diplomacy"
+  ],
+  "/cards/theme/008-diplomatic-marriage.webp": [
+    "diplomacy"
+  ],
+  "/cards/theme/009-knowledge-sharing.webp": [
+    "diplomacy"
+  ],
+  "/cards/theme/010-knowledge-sharing.webp": [
+    "diplomacy"
+  ],
+  "/cards/theme/011-international-style.webp": [
+    "diplomacy"
+  ],
+  "/cards/theme/012-international-style.webp": [
+    "diplomacy"
+  ],
+  "/cards/theme/013-night-attack.webp": [
+    "hospitality"
+  ],
+  "/cards/theme/014-night-attack.webp": [
+    "hospitality"
+  ],
+  "/cards/theme/015-sea-peoples-raid.webp": [
+    "sack-palace"
+  ],
+  "/cards/theme/016-sea-peoples-raid.webp": [
+    "sack-palace"
+  ],
+  "/cards/theme/017-desertion.webp": [
+    "sack-palace"
+  ],
+  "/cards/theme/018-desertion.webp": [
+    "sack-palace"
+  ],
+  "/cards/theme/019-doldrums.webp": [
+    "voyage"
+  ],
+  "/cards/theme/020-shifting-wind.webp": [
+    "voyage"
+  ],
+  "/cards/theme/021-shifting-wind.webp": [
+    "voyage"
+  ],
+  "/cards/theme/022-fair-wind-and-smooth-seas.webp": [
+    "voyage"
+  ],
+  "/cards/theme/023-fair-wind-and-smooth-seas.webp": [
+    "voyage"
+  ],
+  "/cards/theme/024-dioskouroi.webp": [
+    "voyage",
+    "storm-resolution"
+  ],
+  "/cards/theme/025-leviathan.webp": [
+    "voyage"
+  ],
+  "/cards/theme/026-intercept.webp": [
+    "trade",
+    "voyage"
+  ],
+  "/cards/theme/027-intercept.webp": [
+    "trade",
+    "voyage"
+  ],
+  "/cards/theme/028-intercept.webp": [
+    "trade",
+    "voyage"
+  ],
+  "/cards/theme/029-intercept.webp": [
+    "trade",
+    "voyage"
+  ],
+  "/cards/theme/030-hidden.webp": [
+    "voyage"
+  ],
+  "/cards/theme/031-will-of-zeus.webp": [
+    "theme",
+    "dice"
+  ],
+  "/cards/theme/032-will-of-zeus.webp": [
+    "theme",
+    "dice"
+  ],
+  "/cards/theme/033-kothar.webp": [
+    "oracle",
+    "dice"
+  ],
+  "/cards/theme/034-kinyras.webp": [
+    "oracle",
+    "dice"
+  ],
+  "/cards/theme/035-sea-god.webp": [
+    "storm-resolution"
+  ],
+  "/cards/theme/036-divine-patroness.webp": [
+    "voyage",
+    "dice"
+  ],
+  "/cards/theme/037-divine-patroness.webp": [
+    "voyage",
+    "dice"
+  ],
+  "/cards/theme/038-divine-patroness.webp": [
+    "voyage",
+    "dice"
+  ],
+  "/cards/theme/039-storm-reverses.webp": [
+    "voyage"
+  ],
+  "/cards/theme/040-storm-reverses.webp": [
+    "voyage"
+  ],
+  "/cards/theme/041-man-overboard.webp": [
+    "storm-resolution"
+  ],
+  "/cards/theme/042-man-overboard.webp": [
+    "storm-resolution"
+  ],
+  "/cards/theme/043-master-shipwork.webp": [
+    "repair",
+    "paris"
+  ],
+  "/cards/theme/044-trickery.webp": [
+    "oracle"
+  ],
+  "/cards/theme/045-inside-information.webp": [
+    "oracle"
+  ],
+  "/cards/theme/046-inside-information.webp": [
+    "oracle"
+  ],
+  "/cards/theme/047-bird-omen.webp": [
+    "oracle"
+  ],
+  "/cards/theme/048-rumors.webp": [
+    "oracle"
+  ],
+  "/cards/theme/049-rumors.webp": [
+    "oracle"
+  ],
+  "/cards/theme/050-news-from-teukros.webp": [
+    "oracle"
+  ],
+  "/cards/theme/051-switching-sides.webp": [
+    "sack-palace"
+  ],
+  "/cards/theme/052-repairs-at-sea.webp": [
+    "voyage"
+  ]
+}

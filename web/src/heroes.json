@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Odysseus",
+    "key": "odysseus",
+    "color": "red",
+    "playable": true,
+    "title": "Man of Twists and Turns",
+    "diplomacy": 0,
+    "sack": 0,
+    "diplomacyGifts": 0,
+    "hospitalityGifts": 0,
+    "sackGifts": 0,
+    "ability": "Draw an extra theme card when you voyage."
+  },
+  {
+    "name": "Menelaos",
+    "key": "menelaos",
+    "color": "green",
+    "playable": true,
+    "title": "Jilted Tryhard",
+    "diplomacy": 0,
+    "sack": 0,
+    "diplomacyGifts": 0,
+    "hospitalityGifts": 2,
+    "sackGifts": 0,
+    "ability": ""
+  },
+  {
+    "name": "Talthybius",
+    "key": "talthybius",
+    "color": "blue",
+    "playable": true,
+    "title": "Herald of the Acheans",
+    "diplomacy": 1,
+    "sack": 0,
+    "diplomacyGifts": 3,
+    "hospitalityGifts": 0,
+    "sackGifts": 0,
+    "ability": ""
+  },
+  {
+    "name": "Paris",
+    "key": "paris",
+    "color": "yellow",
+    "playable": true,
+    "title": "Treacherous Guest",
+    "diplomacy": 0,
+    "sack": 0,
+    "diplomacyGifts": 0,
+    "hospitalityGifts": 0,
+    "sackGifts": 1,
+    "ability": "Start with six gifts, a random Helen, Master Shipwork, and Night Attack."
+  },
+  {
+    "name": "Agapenor",
+    "key": "agapenor",
+    "color": "purple",
+    "playable": true,
+    "title": "Arcadian Migration Leader",
+    "diplomacy": 1,
+    "sack": 0,
+    "diplomacyGifts": 0,
+    "hospitalityGifts": 0,
+    "sackGifts": 0,
+    "ability": "When you establish a New Foundation, search the Gift Pool for three Sea Peoples and add them."
+  },
+  {
+    "name": "Teukros",
+    "key": "teukros",
+    "color": "olive",
+    "playable": true,
+    "title": "Exiled Veteran",
+    "diplomacy": 1,
+    "sack": 1,
+    "diplomacyGifts": 0,
+    "hospitalityGifts": 0,
+    "sackGifts": 0,
+    "ability": ""
+  },
+  {
+    "name": "Dmetor",
+    "key": "dmetor",
+    "color": "wine",
+    "playable": true,
+    "title": "Ruthless Achaean Warlord",
+    "diplomacy": -1,
+    "sack": 2,
+    "diplomacyGifts": 0,
+    "hospitalityGifts": 1,
+    "sackGifts": 0,
+    "ability": ""
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "doldrums": [
+    "#2F7DB8",
+    "#FFFFFF"
+  ],
+  "shifting-wind": [
+    "#606C8E",
+    "#FFFFFF"
+  ],
+  "fair-wind-and-smooth-seas": [
+    "#6B1513",
+    "#FFF3E1"
+  ],
+  "dioskouroi": [
+    "#8A553A",
+    "#FFF3E1"
+  ],
+  "leviathan": [
+    "#384C60",
+    "#FFFFFF"
+  ],
+  "intercept": [
+    "#5E3A08",
+    "#FFF3E1"
+  ],
+  "hidden": [
+    "#2B875C",
+    "#FFFFFF"
+  ],
+  "divine-patroness": [
+    "#F1E6D0",
+    "#494030"
+  ],
+  "storm-reverses": [
+    "#5AA7A0",
+    "#10302D"
+  ],
+  "repairs-at-sea": [
+    "#6B618B",
+    "#FFFFFF"
+  ],
+  "sea-god": [
+    "#70959F",
+    "#0F2229"
+  ],
+  "man-overboard": [
+    "#171310",
+    "#FFF3E1"
+  ],
+  "will-of-zeus": [
+    "#525268",
+    "#FFFFFF"
+  ],
+  "kothar": [
+    "#AE7452",
+    "#2B1608"
+  ],
+  "kinyras": [
+    "#D39A3D",
+    "#2E2412"
+  ]
+}

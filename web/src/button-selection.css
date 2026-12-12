@@ -1,0 +1,40 @@
+/* Progress cues carry an animated maze behind their content (see maze-cue.ts).
+   It is painted in white at partial opacity, so it is always a lighter shade of
+   the field it sits on. Zero-specificity
+   positioning leaves already-positioned buttons in control of their layout. */
+:where(button.progress-cue) { color: #fff; }
+:where(button.progress-cue:not(:disabled), button.shimmer-action:not(:disabled), .phase-progress-cue) {
+  position: relative;
+  isolation: isolate;
+}
+button.progress-cue:not(:disabled)::before,
+button.shimmer-action:not(:disabled)::before,
+.phase-progress-cue::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-color: #fff;
+  opacity: .32;
+  /* The tile is 40 by 6 cells of 9px, drawn at a third of that size (see maze-cue.ts). */
+  -webkit-mask-size: 360px 54px;
+  mask-size: 360px 54px;
+  image-rendering: pixelated;
+  -webkit-mask-repeat: repeat;
+  mask-repeat: repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+/* Hovering lifts the whole field slightly, beneath the maze and the label. */
+button.progress-cue:not(:disabled)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background: #fff;
+  opacity: 0;
+  transition: opacity .15s ease;
+}
+button.progress-cue:not(:disabled):hover::after { opacity: .14; }

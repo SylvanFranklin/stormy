@@ -1,0 +1,4199 @@
+{
+ "id": "a5-ZkHEAZLMhlb01RfZmIn48",
+ "room": {
+  "pieces": {
+   "yellow": {
+    "x": 0.06287588846364134,
+    "y": 0.8130612244897959
+   },
+   "green": {
+    "x": 0.846364133406233,
+    "y": 0.5959183673469388
+   },
+   "red": {
+    "x": 0.7944231820667031,
+    "y": 0.10204081632653061
+   },
+   "blue": {
+    "x": 0.7014762165117551,
+    "y": 0.3812244897959184
+   }
+  },
+  "log": [],
+  "boardVersion": 2,
+  "disableTrialCombat": true,
+  "lobby": {
+   "started": true,
+   "seats": [
+    {
+     "color": "blue",
+     "name": "Player 1",
+     "token": "g1Ptprqs-YtpEBmuk44FOegT1YJdlam2"
+    },
+    {
+     "color": "red",
+     "name": "Player 2",
+     "token": "b9SDrxS3n2BYVDNr-IqiQdJ7jfC0-pKt"
+    },
+    {
+     "color": "green",
+     "name": "Player 3",
+     "token": "dgPUZ98nDm8gic6-hbPSr2nTyaMXMR8v"
+    },
+    {
+     "color": "yellow",
+     "name": "Player 4",
+     "token": "0uaG4IOzJmbS8_4vZ_8XaCwctMAuveKM"
+    }
+   ],
+   "solo": true
+  },
+  "gameConfiguration": {
+   "trade": true,
+   "voyage": true,
+   "encounter": true,
+   "helen": true,
+   "themes": true,
+   "trial": false,
+   "simpleVoyage": true
+  },
+  "decks": {
+   "combat": {
+    "draw": [
+     "/cards/combat/022-all-out-defense.webp",
+     "/cards/combat/018-boastful-prayer.webp",
+     "/cards/combat/012-savage-slash.webp",
+     "/cards/combat/031-nightfall-draw.webp",
+     "/cards/combat/023-all-out-defense.webp",
+     "/cards/combat/008-new-weapon.webp",
+     "/cards/combat/004-divine-mist.webp",
+     "/cards/combat/010-sweat-blinded.webp",
+     "/cards/combat/020-hurl-spear.webp",
+     "/cards/combat/014-bloodlust.webp",
+     "/cards/combat/021-hurl-spear.webp",
+     "/cards/combat/019-boastful-prayer.webp",
+     "/cards/combat/029-massive-boulder.webp",
+     "/cards/combat/024-huge-rock.webp",
+     "/cards/combat/001-cheap-shot.webp",
+     "/cards/combat/009-new-weapon.webp",
+     "/cards/combat/005-deflect.webp",
+     "/cards/combat/016-stunned.webp",
+     "/cards/combat/006-first-strike.webp",
+     "/cards/combat/015-time-out.webp",
+     "/cards/combat/002-disarm.webp",
+     "/cards/combat/030-divine-aid.webp",
+     "/cards/combat/027-zeus-balance.webp",
+     "/cards/combat/025-truce-broken.webp",
+     "/cards/combat/028-greaves.webp",
+     "/cards/combat/026-bulwark-of-the-achaeans.webp",
+     "/cards/combat/017-crushing-blow.webp",
+     "/cards/combat/013-knife-in-ribs.webp",
+     "/cards/combat/003-epic-taunt.webp",
+     "/cards/combat/032-lion-s-fury.webp",
+     "/cards/combat/007-compare-lineage.webp",
+     "/cards/combat/011-vicious-thrust.webp"
+    ],
+    "discard": [],
+    "faceUp": false
+   },
+   "helen-year": {
+    "draw": [
+     "/cards/helen-year/017-escape-3.webp",
+     "/cards/helen-year/011-unwilling.webp",
+     "/cards/helen-year/020-agauos.webp",
+     "/cards/helen-year/014-unwilling.webp",
+     "/cards/helen-year/006-willing.webp",
+     "/cards/helen-year/021-hermes.webp",
+     "/cards/helen-year/022-hermes.webp",
+     "/cards/helen-year/008-willing.webp",
+     "/cards/helen-year/015-escape-1.webp",
+     "/cards/helen-year/005-willing.webp",
+     "/cards/helen-year/007-willing.webp",
+     "/cards/helen-year/012-unwilling.webp",
+     "/cards/helen-year/004-spring.webp",
+     "/cards/helen-year/016-escape-2.webp",
+     "/cards/helen-year/018-escape-4.webp",
+     "/cards/helen-year/003-winter.webp",
+     "/cards/helen-year/009-willing.webp",
+     "/cards/helen-year/013-unwilling.webp",
+     "/cards/helen-year/002-autumn.webp",
+     "/cards/helen-year/010-unwilling.webp",
+     "/cards/helen-year/019-pleisthenes.webp"
+    ],
+    "discard": [],
+    "faceUp": false
+   },
+   "hospitality": {
+    "draw": [
+     "/cards/hospitality/012-favorable-omen.webp",
+     "/cards/hospitality/027-rumors-of-helen.webp",
+     "/cards/hospitality/006-chief-herald.webp",
+     "/cards/hospitality/021-new-ship.webp",
+     "/cards/hospitality/016-hostage.webp",
+     "/cards/hospitality/020-nepenthe.webp",
+     "/cards/hospitality/023-pirate-ally.webp",
+     "/cards/hospitality/009-master-navigator.webp",
+     "/cards/hospitality/010-famous-singer.webp",
+     "/cards/hospitality/029-sea-god-s-festival.webp",
+     "/cards/hospitality/018-kothar-s-gift.webp",
+     "/cards/hospitality/033-warrior-poet.webp",
+     "/cards/hospitality/014-great-harvest.webp",
+     "/cards/hospitality/015-harbor-market.webp",
+     "/cards/hospitality/004-elite-merchant.webp",
+     "/cards/hospitality/026-rumors-of-helen.webp",
+     "/cards/hospitality/019-micrologos.webp",
+     "/cards/hospitality/013-gift-to-the-gods.webp",
+     "/cards/hospitality/024-queen-of-heaven.webp",
+     "/cards/hospitality/022-old-windbag.webp",
+     "/cards/hospitality/005-expert-healer.webp",
+     "/cards/hospitality/001-ambush.webp",
+     "/cards/hospitality/007-expert-helmsman.webp",
+     "/cards/hospitality/025-queen-s-mercy.webp",
+     "/cards/hospitality/008-master-archer.webp",
+     "/cards/hospitality/002-asaminthos.webp",
+     "/cards/hospitality/003-contest.webp",
+     "/cards/hospitality/035-wise-elder.webp",
+     "/cards/hospitality/032-useful-contact.webp",
+     "/cards/hospitality/028-rumors-of-helen.webp",
+     "/cards/hospitality/036-wrath-of-baal.webp",
+     "/cards/hospitality/011-fugitive-diviner.webp",
+     "/cards/hospitality/017-kinnaru-s-gift.webp",
+     "/cards/hospitality/034-waylaid.webp",
+     "/cards/hospitality/030-storm-god-festival.webp",
+     "/cards/hospitality/031-supply-shortage.webp"
+    ],
+    "discard": [],
+    "faceUp": false,
+    "held": []
+   },
+   "theme": {
+    "draw": [
+     "/cards/theme/007-diplomatic-marriage.webp",
+     "/cards/theme/003-famine-relief.webp",
+     "/cards/theme/045-inside-information.webp",
+     "/cards/theme/047-bird-omen.webp",
+     "/cards/theme/034-kinyras.webp",
+     "/cards/theme/046-inside-information.webp",
+     "/cards/theme/048-rumors.webp",
+     "/cards/theme/025-leviathan.webp",
+     "/cards/theme/030-hidden.webp",
+     "/cards/theme/017-desertion.webp",
+     "/cards/theme/026-intercept.webp",
+     "/cards/theme/036-divine-patroness.webp",
+     "/cards/theme/037-divine-patroness.webp",
+     "/cards/theme/009-knowledge-sharing.webp",
+     "/cards/theme/052-repairs-at-sea.webp",
+     "/cards/theme/039-storm-reverses.webp",
+     "/cards/theme/020-shifting-wind.webp",
+     "/cards/theme/015-sea-peoples-raid.webp",
+     "/cards/theme/016-sea-peoples-raid.webp",
+     "/cards/theme/005-military-aid.webp",
+     "/cards/theme/006-military-aid.webp",
+     "/cards/theme/008-diplomatic-marriage.webp",
+     "/cards/theme/022-fair-wind-and-smooth-seas.webp",
+     "/cards/theme/035-sea-god.webp",
+     "/cards/theme/049-rumors.webp",
+     "/cards/theme/024-dioskouroi.webp",
+     "/cards/theme/027-intercept.webp",
+     "/cards/theme/041-man-overboard.webp",
+     "/cards/theme/031-will-of-zeus.webp",
+     "/cards/theme/028-intercept.webp",
+     "/cards/theme/023-fair-wind-and-smooth-seas.webp",
+     "/cards/theme/001-begging-off.webp",
+     "/cards/theme/044-trickery.webp",
+     "/cards/theme/019-doldrums.webp",
+     "/cards/theme/038-divine-patroness.webp",
+     "/cards/theme/033-kothar.webp",
+     "/cards/theme/014-night-attack.webp",
+     "/cards/theme/011-international-style.webp",
+     "/cards/theme/010-knowledge-sharing.webp",
+     "/cards/theme/042-man-overboard.webp",
+     "/cards/theme/004-famine-relief.webp",
+     "/cards/theme/051-switching-sides.webp",
+     "/cards/theme/012-international-style.webp",
+     "/cards/theme/021-shifting-wind.webp",
+     "/cards/theme/050-news-from-teukros.webp",
+     "/cards/theme/032-will-of-zeus.webp",
+     "/cards/theme/029-intercept.webp",
+     "/cards/theme/018-desertion.webp",
+     "/cards/theme/040-storm-reverses.webp",
+     "/cards/theme/002-a-caution-to-all.webp"
+    ],
+    "discard": [],
+    "faceUp": false
+   },
+   "voyage-winter": {
+    "draw": [
+     "/cards/voyage/016-winter-16.webp",
+     "/cards/voyage/001-winter-01.webp",
+     "/cards/voyage/006-winter-06.webp",
+     "/cards/voyage/007-winter-07.webp",
+     "/cards/voyage/003-winter-03.webp",
+     "/cards/voyage/013-winter-13.webp",
+     "/cards/voyage/011-winter-11.webp",
+     "/cards/voyage/002-winter-02.webp",
+     "/cards/voyage/014-winter-14.webp",
+     "/cards/voyage/010-winter-10.webp",
+     "/cards/voyage/015-winter-15.webp",
+     "/cards/voyage/009-winter-09.webp",
+     "/cards/voyage/012-winter-12.webp",
+     "/cards/voyage/008-winter-08.webp",
+     "/cards/voyage/005-winter-05.webp",
+     "/cards/voyage/004-winter-04.webp"
+    ],
+    "discard": [],
+    "faceUp": false
+   },
+   "voyage-spring": {
+    "draw": [
+     "/cards/voyage/021-spring-05.webp",
+     "/cards/voyage/029-spring-13.webp",
+     "/cards/voyage/031-spring-15.webp",
+     "/cards/voyage/032-spring-16.webp",
+     "/cards/voyage/030-spring-14.webp",
+     "/cards/voyage/027-spring-11.webp",
+     "/cards/voyage/024-spring-08.webp",
+     "/cards/voyage/020-spring-04.webp",
+     "/cards/voyage/026-spring-10.webp",
+     "/cards/voyage/017-spring-01.webp",
+     "/cards/voyage/019-spring-03.webp",
+     "/cards/voyage/018-spring-02.webp",
+     "/cards/voyage/022-spring-06.webp",
+     "/cards/voyage/028-spring-12.webp",
+     "/cards/voyage/025-spring-09.webp",
+     "/cards/voyage/023-spring-07.webp"
+    ],
+    "discard": [],
+    "faceUp": false
+   },
+   "voyage-summer": {
+    "draw": [],
+    "discard": [
+     "/cards/voyage/045-summer-13.webp",
+     "/cards/voyage/033-summer-01.webp",
+     "/cards/voyage/036-summer-04.webp",
+     "/cards/voyage/037-summer-05.webp",
+     "/cards/voyage/047-summer-15.webp"
+    ],
+    "faceUp": false
+   },
+   "voyage-autumn": {
+    "draw": [
+     "/cards/voyage/060-autumn-12.webp",
+     "/cards/voyage/064-autumn-16.webp",
+     "/cards/voyage/051-autumn-03.webp",
+     "/cards/voyage/052-autumn-04.webp",
+     "/cards/voyage/049-autumn-01.webp",
+     "/cards/voyage/055-autumn-07.webp",
+     "/cards/voyage/054-autumn-06.webp",
+     "/cards/voyage/050-autumn-02.webp",
+     "/cards/voyage/063-autumn-15.webp",
+     "/cards/voyage/053-autumn-05.webp",
+     "/cards/voyage/061-autumn-13.webp",
+     "/cards/voyage/059-autumn-11.webp",
+     "/cards/voyage/062-autumn-14.webp",
+     "/cards/voyage/056-autumn-08.webp",
+     "/cards/voyage/057-autumn-09.webp",
+     "/cards/voyage/058-autumn-10.webp"
+    ],
+    "discard": [],
+    "faceUp": false
+   },
+   "gifts": {
+    "draw": [
+     {
+      "front": "/gifts-v2/004-front.webp",
+      "back": "/gifts-v2/004-back.webp",
+      "names": {
+       "front": "Lyre",
+       "back": "Vessel Blue Two"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "vessel-blue-two",
+        "name": "Vessel Blue Two",
+        "values": [
+         2,
+         5,
+         9
+        ],
+        "images": [
+         "/assets/gift-stacks/vessel-blue-two-1.webp",
+         "/assets/gift-stacks/vessel-blue-two-2.webp",
+         "/assets/gift-stacks/vessel-blue-two-3.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "light",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 2,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/065-front.webp",
+      "back": "/gifts-v2/065-back.webp",
+      "names": {
+       "front": "Vessel Red",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "vessel-red",
+        "name": "Vessel Red",
+        "values": [
+         2,
+         4,
+         7,
+         10
+        ],
+        "images": [
+         "/assets/gift-stacks/vessel-red-1.webp",
+         "/assets/gift-stacks/vessel-red-2.webp",
+         "/assets/gift-stacks/vessel-red-3.webp",
+         "/assets/gift-stacks/vessel-red-4.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Foodstuffs",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 2,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/047-front.webp",
+      "back": "/gifts-v2/047-back.webp",
+      "names": {
+       "front": "Copper Ingot",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "copper-ingot",
+        "name": "Copper Ingot",
+        "values": [
+         2,
+         5,
+         9,
+         14
+        ],
+        "images": [
+         "/assets/gift-stacks/copper-ingot-1.webp",
+         "/assets/gift-stacks/copper-ingot-2.webp",
+         "/assets/gift-stacks/copper-ingot-3.webp",
+         "/assets/gift-stacks/copper-ingot-4.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 2,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/071-front.webp",
+      "back": "/gifts-v2/071-back.webp",
+      "names": {
+       "front": "Ebony",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "ebony",
+        "name": "Ebony",
+        "values": [
+         4,
+         9
+        ],
+        "images": [
+         "/assets/gift-stacks/ebony-1.webp",
+         "/assets/gift-stacks/ebony-2.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Luxury Industrial",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 4,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 4,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/001-front.webp",
+      "back": "/gifts-v2/001-back.webp",
+      "names": {
+       "front": "Canaanite God",
+       "back": "Simple Cloth"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "simple-cloth",
+        "name": "Simple Cloth",
+        "values": [
+         1,
+         3,
+         6,
+         10
+        ],
+        "images": [
+         "/assets/gift-stacks/simple-cloth-1.webp",
+         "/assets/gift-stacks/simple-cloth-2.webp",
+         "/assets/gift-stacks/simple-cloth-3.webp",
+         "/assets/gift-stacks/simple-cloth-4.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "medium",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 2,
+       "back": 1
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 1
+      }
+     },
+     {
+      "front": "/gifts-v2/073-front.webp",
+      "back": "/gifts-v2/073-back.webp",
+      "names": {
+       "front": "Gold",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "gold",
+        "name": "Gold",
+        "values": [
+         4,
+         9,
+         15,
+         22
+        ],
+        "images": [
+         "/assets/gift-stacks/gold-1.webp",
+         "/assets/gift-stacks/gold-2.webp",
+         "/assets/gift-stacks/gold-3.webp",
+         "/assets/gift-stacks/gold-4.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Luxury Industrial",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 4,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 4,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/042-front.webp",
+      "back": "/gifts-v2/042-back.webp",
+      "names": {
+       "front": "Silver-Hilted Sword",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": null,
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": ""
+      },
+      "weights": {
+       "front": "light",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/015-front.webp",
+      "back": "/gifts-v2/015-back.webp",
+      "names": {
+       "front": "Nepenthe",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "nepenthe",
+        "name": "Nepenthe",
+        "values": [
+         3,
+         7,
+         12
+        ],
+        "images": [
+         "/assets/gift-stacks/nepenthe-1.webp",
+         "/assets/gift-stacks/nepenthe-2.webp",
+         "/assets/gift-stacks/nepenthe-3.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": ""
+      },
+      "weights": {
+       "front": "medium",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/070-front.webp",
+      "back": "/gifts-v2/070-back.webp",
+      "names": {
+       "front": "Ebony",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "ebony",
+        "name": "Ebony",
+        "values": [
+         4,
+         9
+        ],
+        "images": [
+         "/assets/gift-stacks/ebony-1.webp",
+         "/assets/gift-stacks/ebony-2.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Luxury Industrial",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 4,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 4,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/031-front.webp",
+      "back": "/gifts-v2/031-back.webp",
+      "names": {
+       "front": "Jewelry",
+       "back": "Kantharos"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "kantharos",
+        "name": "Kantharos",
+        "values": [
+         2,
+         5,
+         9
+        ],
+        "images": [
+         "/assets/gift-stacks/kantharos-1.webp",
+         "/assets/gift-stacks/kantharos-2.webp",
+         "/assets/gift-stacks/kantharos-3.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Luxury Unique",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "light",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 2,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/069-front.webp",
+      "back": "/gifts-v2/069-back.webp",
+      "names": {
+       "front": "Amphora Three",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "amphora-three",
+        "name": "Amphora Three",
+        "values": [
+         2,
+         3,
+         5,
+         8
+        ],
+        "images": [
+         "/assets/gift-stacks/amphora-three-1.webp",
+         "/assets/gift-stacks/amphora-three-2.webp",
+         "/assets/gift-stacks/amphora-three-3.webp",
+         "/assets/gift-stacks/amphora-three-4.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Foodstuffs",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 2,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/076-front.webp",
+      "back": "/gifts-v2/076-back.webp",
+      "names": {
+       "front": "Ivory Raw",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "ivory-raw",
+        "name": "Ivory Raw",
+        "values": [
+         4,
+         9,
+         15
+        ],
+        "images": [
+         "/assets/gift-stacks/ivory-raw-1.webp",
+         "/assets/gift-stacks/ivory-raw-2.webp",
+         "/assets/gift-stacks/ivory-raw-3.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Luxury Industrial",
+       "back": ""
+      },
+      "weights": {
+       "front": "medium",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 4,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 4,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/063-front.webp",
+      "back": "/gifts-v2/063-back.webp",
+      "names": {
+       "front": "Vessel Red",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "vessel-red",
+        "name": "Vessel Red",
+        "values": [
+         2,
+         4,
+         7,
+         10
+        ],
+        "images": [
+         "/assets/gift-stacks/vessel-red-1.webp",
+         "/assets/gift-stacks/vessel-red-2.webp",
+         "/assets/gift-stacks/vessel-red-3.webp",
+         "/assets/gift-stacks/vessel-red-4.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Foodstuffs",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 2,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/013-front.webp",
+      "back": "/gifts-v2/013-back.webp",
+      "names": {
+       "front": "Nepenthe",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "nepenthe",
+        "name": "Nepenthe",
+        "values": [
+         3,
+         7,
+         12
+        ],
+        "images": [
+         "/assets/gift-stacks/nepenthe-1.webp",
+         "/assets/gift-stacks/nepenthe-2.webp",
+         "/assets/gift-stacks/nepenthe-3.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": ""
+      },
+      "weights": {
+       "front": "medium",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/026-front.webp",
+      "back": "/gifts-v2/026-back.webp",
+      "names": {
+       "front": "Bees",
+       "back": "Rhyton"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "rhyton",
+        "name": "Rhyton",
+        "values": [
+         2,
+         3,
+         6,
+         10
+        ],
+        "images": [
+         "/assets/gift-stacks/rhyton-1.webp",
+         "/assets/gift-stacks/rhyton-2.webp",
+         "/assets/gift-stacks/rhyton-3.webp",
+         "/assets/gift-stacks/rhyton-4.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Luxury Unique",
+       "back": "Foodstuffs"
+      },
+      "weights": {
+       "front": "light",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/010-front.webp",
+      "back": "/gifts-v2/010-back.webp",
+      "names": {
+       "front": "Ostrich Egg",
+       "back": "Tripod One"
+      },
+      "stacking": {
+       "front": {
+        "key": "ostrich-egg",
+        "name": "Ostrich Egg",
+        "values": [
+         3,
+         5
+        ],
+        "images": [
+         "/assets/gift-stacks/ostrich-egg-1.webp",
+         "/assets/gift-stacks/ostrich-egg-2.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": "Luxury Unique"
+      },
+      "weights": {
+       "front": "medium",
+       "back": "light"
+      },
+      "fame": {
+       "front": 3,
+       "back": 3
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 3
+      }
+     },
+     {
+      "front": "/gifts-v2/080-front.webp",
+      "back": "/gifts-v2/080-back.webp",
+      "names": {
+       "front": "Rats",
+       "back": "Rats"
+      },
+      "stacking": {
+       "front": null,
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "",
+       "back": ""
+      },
+      "weights": {
+       "front": "medium",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 0,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 0,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/049-front.webp",
+      "back": "/gifts-v2/049-back.webp",
+      "names": {
+       "front": "Copper Ingot",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "copper-ingot",
+        "name": "Copper Ingot",
+        "values": [
+         2,
+         5,
+         9,
+         14
+        ],
+        "images": [
+         "/assets/gift-stacks/copper-ingot-1.webp",
+         "/assets/gift-stacks/copper-ingot-2.webp",
+         "/assets/gift-stacks/copper-ingot-3.webp",
+         "/assets/gift-stacks/copper-ingot-4.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 2,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/075-front.webp",
+      "back": "/gifts-v2/075-back.webp",
+      "names": {
+       "front": "Gold",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "gold",
+        "name": "Gold",
+        "values": [
+         4,
+         9,
+         15,
+         22
+        ],
+        "images": [
+         "/assets/gift-stacks/gold-1.webp",
+         "/assets/gift-stacks/gold-2.webp",
+         "/assets/gift-stacks/gold-3.webp",
+         "/assets/gift-stacks/gold-4.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Luxury Industrial",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 4,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 4,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/028-front.webp",
+      "back": "/gifts-v2/028-back.webp",
+      "names": {
+       "front": "Earrings",
+       "back": "Kantharos"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "kantharos",
+        "name": "Kantharos",
+        "values": [
+         2,
+         5,
+         9
+        ],
+        "images": [
+         "/assets/gift-stacks/kantharos-1.webp",
+         "/assets/gift-stacks/kantharos-2.webp",
+         "/assets/gift-stacks/kantharos-3.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Luxury Unique",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "light",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 2,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/041-front.webp",
+      "back": "/gifts-v2/041-back.webp",
+      "names": {
+       "front": "Iron Knife",
+       "back": "Simple Cloth"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "simple-cloth",
+        "name": "Simple Cloth",
+        "values": [
+         1,
+         3,
+         6,
+         10
+        ],
+        "images": [
+         "/assets/gift-stacks/simple-cloth-1.webp",
+         "/assets/gift-stacks/simple-cloth-2.webp",
+         "/assets/gift-stacks/simple-cloth-3.webp",
+         "/assets/gift-stacks/simple-cloth-4.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "light",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 1,
+       "back": 1
+      },
+      "themeFame": {
+       "front": 1,
+       "back": 1
+      }
+     },
+     {
+      "front": "/gifts-v2/039-front.webp",
+      "back": "/gifts-v2/039-back.webp",
+      "names": {
+       "front": "Uncommon Thorax",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": null,
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": ""
+      },
+      "weights": {
+       "front": "light",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/033-front.webp",
+      "back": "/gifts-v2/033-back.webp",
+      "names": {
+       "front": "Symposium Bowl",
+       "back": "Fruits"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "fruits",
+        "name": "Fruits",
+        "values": [
+         2,
+         4,
+         6,
+         8
+        ],
+        "images": [
+         "/assets/gift-stacks/fruits-1.webp",
+         "/assets/gift-stacks/fruits-2.webp",
+         "/assets/gift-stacks/fruits-3.webp",
+         "/assets/gift-stacks/fruits-4.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Luxury Unique",
+       "back": "Foodstuffs"
+      },
+      "weights": {
+       "front": "light",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/059-front.webp",
+      "back": "/gifts-v2/059-back.webp",
+      "names": {
+       "front": "Cedar",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "cedar",
+        "name": "Cedar",
+        "values": [
+         3,
+         7,
+         12
+        ],
+        "images": [
+         "/assets/gift-stacks/cedar-1.webp",
+         "/assets/gift-stacks/cedar-2.webp",
+         "/assets/gift-stacks/cedar-3.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/061-front.webp",
+      "back": "/gifts-v2/061-back.webp",
+      "names": {
+       "front": "Fruits",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "fruits",
+        "name": "Fruits",
+        "values": [
+         2,
+         4,
+         6,
+         8
+        ],
+        "images": [
+         "/assets/gift-stacks/fruits-1.webp",
+         "/assets/gift-stacks/fruits-2.webp",
+         "/assets/gift-stacks/fruits-3.webp",
+         "/assets/gift-stacks/fruits-4.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Foodstuffs",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 2,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/009-front.webp",
+      "back": "/gifts-v2/009-back.webp",
+      "names": {
+       "front": "Ostrich Egg",
+       "back": "Bracelet"
+      },
+      "stacking": {
+       "front": {
+        "key": "ostrich-egg",
+        "name": "Ostrich Egg",
+        "values": [
+         3,
+         5
+        ],
+        "images": [
+         "/assets/gift-stacks/ostrich-egg-1.webp",
+         "/assets/gift-stacks/ostrich-egg-2.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": "Luxury Unique"
+      },
+      "weights": {
+       "front": "medium",
+       "back": "light"
+      },
+      "fame": {
+       "front": 3,
+       "back": 3
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 3
+      }
+     },
+     {
+      "front": "/gifts-v2/014-front.webp",
+      "back": "/gifts-v2/014-back.webp",
+      "names": {
+       "front": "Nepenthe",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "nepenthe",
+        "name": "Nepenthe",
+        "values": [
+         3,
+         7,
+         12
+        ],
+        "images": [
+         "/assets/gift-stacks/nepenthe-1.webp",
+         "/assets/gift-stacks/nepenthe-2.webp",
+         "/assets/gift-stacks/nepenthe-3.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": ""
+      },
+      "weights": {
+       "front": "medium",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/045-front.webp",
+      "back": "/gifts-v2/045-back.webp",
+      "names": {
+       "front": "Uncommon Spear",
+       "back": "Vessel Blue Two"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "vessel-blue-two",
+        "name": "Vessel Blue Two",
+        "values": [
+         2,
+         5,
+         9
+        ],
+        "images": [
+         "/assets/gift-stacks/vessel-blue-two-1.webp",
+         "/assets/gift-stacks/vessel-blue-two-2.webp",
+         "/assets/gift-stacks/vessel-blue-two-3.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "light",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 2,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/006-front.webp",
+      "back": "/gifts-v2/006-back.webp",
+      "names": {
+       "front": "Stand",
+       "back": "Rhyton"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "rhyton",
+        "name": "Rhyton",
+        "values": [
+         2,
+         3,
+         6,
+         10
+        ],
+        "images": [
+         "/assets/gift-stacks/rhyton-1.webp",
+         "/assets/gift-stacks/rhyton-2.webp",
+         "/assets/gift-stacks/rhyton-3.webp",
+         "/assets/gift-stacks/rhyton-4.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": "Foodstuffs"
+      },
+      "weights": {
+       "front": "light",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/058-front.webp",
+      "back": "/gifts-v2/058-back.webp",
+      "names": {
+       "front": "Cedar",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "cedar",
+        "name": "Cedar",
+        "values": [
+         3,
+         7,
+         12
+        ],
+        "images": [
+         "/assets/gift-stacks/cedar-1.webp",
+         "/assets/gift-stacks/cedar-2.webp",
+         "/assets/gift-stacks/cedar-3.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/040-front.webp",
+      "back": "/gifts-v2/040-back.webp",
+      "names": {
+       "front": "Helmet",
+       "back": "Cloth"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "cloth",
+        "name": "Cloth",
+        "values": [
+         2,
+         5,
+         9,
+         14
+        ],
+        "images": [
+         "/assets/gift-stacks/cloth-1.webp",
+         "/assets/gift-stacks/cloth-2.webp",
+         "/assets/gift-stacks/cloth-3.webp",
+         "/assets/gift-stacks/cloth-4.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "light",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 2,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/050-front.webp",
+      "back": "/gifts-v2/050-back.webp",
+      "names": {
+       "front": "Copper Ingot",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "copper-ingot",
+        "name": "Copper Ingot",
+        "values": [
+         2,
+         5,
+         9,
+         14
+        ],
+        "images": [
+         "/assets/gift-stacks/copper-ingot-1.webp",
+         "/assets/gift-stacks/copper-ingot-2.webp",
+         "/assets/gift-stacks/copper-ingot-3.webp",
+         "/assets/gift-stacks/copper-ingot-4.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 2,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/022-front.webp",
+      "back": "/gifts-v2/022-back.webp",
+      "names": {
+       "front": "Axe",
+       "back": "Glass Ingots"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "glass-ingots",
+        "name": "Glass Ingots",
+        "values": [
+         3,
+         7,
+         12
+        ],
+        "images": [
+         "/assets/gift-stacks/glass-ingots-1.webp",
+         "/assets/gift-stacks/glass-ingots-2.webp",
+         "/assets/gift-stacks/glass-ingots-3.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "light",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 2,
+       "back": 3
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 3
+      }
+     },
+     {
+      "front": "/gifts-v2/012-front.webp",
+      "back": "/gifts-v2/012-back.webp",
+      "names": {
+       "front": "Tortoise Shell",
+       "back": "Vessel Red"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "vessel-red",
+        "name": "Vessel Red",
+        "values": [
+         2,
+         4,
+         7,
+         10
+        ],
+        "images": [
+         "/assets/gift-stacks/vessel-red-1.webp",
+         "/assets/gift-stacks/vessel-red-2.webp",
+         "/assets/gift-stacks/vessel-red-3.webp",
+         "/assets/gift-stacks/vessel-red-4.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": "Foodstuffs"
+      },
+      "weights": {
+       "front": "medium",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 2,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/082-front.webp",
+      "back": "/gifts-v2/082-back.webp",
+      "names": {
+       "front": "Goat",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": null,
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "",
+       "back": ""
+      },
+      "weights": {
+       "front": "medium",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 0,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/002-front.webp",
+      "back": "/gifts-v2/002-back.webp",
+      "names": {
+       "front": "Music Girls",
+       "back": "Fruits"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "fruits",
+        "name": "Fruits",
+        "values": [
+         2,
+         4,
+         6,
+         8
+        ],
+        "images": [
+         "/assets/gift-stacks/fruits-1.webp",
+         "/assets/gift-stacks/fruits-2.webp",
+         "/assets/gift-stacks/fruits-3.webp",
+         "/assets/gift-stacks/fruits-4.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": "Foodstuffs"
+      },
+      "weights": {
+       "front": "medium",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 4,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 4,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/046-front.webp",
+      "back": "/gifts-v2/046-back.webp",
+      "names": {
+       "front": "Uncommon Spear",
+       "back": "Cloth"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "cloth",
+        "name": "Cloth",
+        "values": [
+         2,
+         5,
+         9,
+         14
+        ],
+        "images": [
+         "/assets/gift-stacks/cloth-1.webp",
+         "/assets/gift-stacks/cloth-2.webp",
+         "/assets/gift-stacks/cloth-3.webp",
+         "/assets/gift-stacks/cloth-4.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "light",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 2,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/003-front.webp",
+      "back": "/gifts-v2/003-back.webp",
+      "names": {
+       "front": "Stone Scepter",
+       "back": "Vessel Red"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "vessel-red",
+        "name": "Vessel Red",
+        "values": [
+         2,
+         4,
+         7,
+         10
+        ],
+        "images": [
+         "/assets/gift-stacks/vessel-red-1.webp",
+         "/assets/gift-stacks/vessel-red-2.webp",
+         "/assets/gift-stacks/vessel-red-3.webp",
+         "/assets/gift-stacks/vessel-red-4.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": "Foodstuffs"
+      },
+      "weights": {
+       "front": "medium",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 5,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 5,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/056-front.webp",
+      "back": "/gifts-v2/056-back.webp",
+      "names": {
+       "front": "Rope",
+       "back": "Simple Cloth"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "simple-cloth",
+        "name": "Simple Cloth",
+        "values": [
+         1,
+         3,
+         6,
+         10
+        ],
+        "images": [
+         "/assets/gift-stacks/simple-cloth-1.webp",
+         "/assets/gift-stacks/simple-cloth-2.webp",
+         "/assets/gift-stacks/simple-cloth-3.webp",
+         "/assets/gift-stacks/simple-cloth-4.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "medium",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 0,
+       "back": 1
+      },
+      "themeFame": {
+       "front": 0,
+       "back": 1
+      }
+     },
+     {
+      "front": "/gifts-v2/081-front.webp",
+      "back": "/gifts-v2/081-back.webp",
+      "names": {
+       "front": "Rats",
+       "back": "Rats"
+      },
+      "stacking": {
+       "front": null,
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "",
+       "back": ""
+      },
+      "weights": {
+       "front": "medium",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 0,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 0,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/043-front.webp",
+      "back": "/gifts-v2/043-back.webp",
+      "names": {
+       "front": "Swords",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": null,
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": ""
+      },
+      "weights": {
+       "front": "light",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/023-front.webp",
+      "back": "/gifts-v2/023-back.webp",
+      "names": {
+       "front": "Resin",
+       "back": "Greaves"
+      },
+      "stacking": {
+       "front": {
+        "key": "resin",
+        "name": "Resin",
+        "values": [
+         3,
+         6,
+         9
+        ],
+        "images": [
+         "/assets/gift-stacks/resin-1.webp",
+         "/assets/gift-stacks/resin-2.webp",
+         "/assets/gift-stacks/resin-3.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": "Military"
+      },
+      "weights": {
+       "front": "medium",
+       "back": "light"
+      },
+      "fame": {
+       "front": 3,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/078-front.webp",
+      "back": "/gifts-v2/078-back.webp",
+      "names": {
+       "front": "Ivory Raw",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "ivory-raw",
+        "name": "Ivory Raw",
+        "values": [
+         4,
+         9,
+         15
+        ],
+        "images": [
+         "/assets/gift-stacks/ivory-raw-1.webp",
+         "/assets/gift-stacks/ivory-raw-2.webp",
+         "/assets/gift-stacks/ivory-raw-3.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Luxury Industrial",
+       "back": ""
+      },
+      "weights": {
+       "front": "medium",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 4,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 4,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/068-front.webp",
+      "back": "/gifts-v2/068-back.webp",
+      "names": {
+       "front": "Amphora Three",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "amphora-three",
+        "name": "Amphora Three",
+        "values": [
+         2,
+         3,
+         5,
+         8
+        ],
+        "images": [
+         "/assets/gift-stacks/amphora-three-1.webp",
+         "/assets/gift-stacks/amphora-three-2.webp",
+         "/assets/gift-stacks/amphora-three-3.webp",
+         "/assets/gift-stacks/amphora-three-4.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Foodstuffs",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 2,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/079-front.webp",
+      "back": "/gifts-v2/079-back.webp",
+      "names": {
+       "front": "Cat",
+       "back": "Baboon"
+      },
+      "stacking": {
+       "front": null,
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "",
+       "back": ""
+      },
+      "weights": {
+       "front": "light",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 2,
+       "back": 8
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 8
+      }
+     },
+     {
+      "front": "/gifts-v2/036-front.webp",
+      "back": "/gifts-v2/036-back.webp",
+      "names": {
+       "front": "Shield",
+       "back": "Vessel Blue Two"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "vessel-blue-two",
+        "name": "Vessel Blue Two",
+        "values": [
+         2,
+         5,
+         9
+        ],
+        "images": [
+         "/assets/gift-stacks/vessel-blue-two-1.webp",
+         "/assets/gift-stacks/vessel-blue-two-2.webp",
+         "/assets/gift-stacks/vessel-blue-two-3.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "light",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 2,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/007-front.webp",
+      "back": "/gifts-v2/007-back.webp",
+      "names": {
+       "front": "Statue",
+       "back": "Simple Cloth"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "simple-cloth",
+        "name": "Simple Cloth",
+        "values": [
+         1,
+         3,
+         6,
+         10
+        ],
+        "images": [
+         "/assets/gift-stacks/simple-cloth-1.webp",
+         "/assets/gift-stacks/simple-cloth-2.webp",
+         "/assets/gift-stacks/simple-cloth-3.webp",
+         "/assets/gift-stacks/simple-cloth-4.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "light",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 3,
+       "back": 1
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 1
+      }
+     },
+     {
+      "front": "/gifts-v2/019-front.webp",
+      "back": "/gifts-v2/019-back.webp",
+      "names": {
+       "front": "Spices",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "spices",
+        "name": "Spices",
+        "values": [
+         3,
+         7,
+         12
+        ],
+        "images": [
+         "/assets/gift-stacks/spices-1.webp",
+         "/assets/gift-stacks/spices-2.webp",
+         "/assets/gift-stacks/spices-3.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": ""
+      },
+      "weights": {
+       "front": "medium",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/017-front.webp",
+      "back": "/gifts-v2/017-back.webp",
+      "names": {
+       "front": "Vessel Silver",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "vessel-silver",
+        "name": "Vessel Silver",
+        "values": [
+         3,
+         7
+        ],
+        "images": [
+         "/assets/gift-stacks/vessel-silver-1.webp",
+         "/assets/gift-stacks/vessel-silver-2.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": ""
+      },
+      "weights": {
+       "front": "medium",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/030-front.webp",
+      "back": "/gifts-v2/030-back.webp",
+      "names": {
+       "front": "Ivory Duck",
+       "back": "Lekythion"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "lekythion",
+        "name": "Lekythion",
+        "values": [
+         2,
+         5,
+         9
+        ],
+        "images": [
+         "/assets/gift-stacks/lekythion-1.webp",
+         "/assets/gift-stacks/lekythion-2.webp",
+         "/assets/gift-stacks/lekythion-3.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Luxury Unique",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "light",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 2,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/052-front.webp",
+      "back": "/gifts-v2/052-back.webp",
+      "names": {
+       "front": "Copper Ingot",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "copper-ingot",
+        "name": "Copper Ingot",
+        "values": [
+         2,
+         5,
+         9,
+         14
+        ],
+        "images": [
+         "/assets/gift-stacks/copper-ingot-1.webp",
+         "/assets/gift-stacks/copper-ingot-2.webp",
+         "/assets/gift-stacks/copper-ingot-3.webp",
+         "/assets/gift-stacks/copper-ingot-4.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 2,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/051-front.webp",
+      "back": "/gifts-v2/051-back.webp",
+      "names": {
+       "front": "Copper Ingot",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "copper-ingot",
+        "name": "Copper Ingot",
+        "values": [
+         2,
+         5,
+         9,
+         14
+        ],
+        "images": [
+         "/assets/gift-stacks/copper-ingot-1.webp",
+         "/assets/gift-stacks/copper-ingot-2.webp",
+         "/assets/gift-stacks/copper-ingot-3.webp",
+         "/assets/gift-stacks/copper-ingot-4.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 2,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/053-front.webp",
+      "back": "/gifts-v2/053-back.webp",
+      "names": {
+       "front": "Tin Ingot",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "tin-ingot",
+        "name": "Tin Ingot",
+        "values": [
+         3,
+         6,
+         10
+        ],
+        "images": [
+         "/assets/gift-stacks/tin-ingot-1.webp",
+         "/assets/gift-stacks/tin-ingot-2.webp",
+         "/assets/gift-stacks/tin-ingot-3.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/066-front.webp",
+      "back": "/gifts-v2/066-back.webp",
+      "names": {
+       "front": "Amphora Three",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "amphora-three",
+        "name": "Amphora Three",
+        "values": [
+         2,
+         3,
+         5,
+         8
+        ],
+        "images": [
+         "/assets/gift-stacks/amphora-three-1.webp",
+         "/assets/gift-stacks/amphora-three-2.webp",
+         "/assets/gift-stacks/amphora-three-3.webp",
+         "/assets/gift-stacks/amphora-three-4.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Foodstuffs",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 2,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/005-front.webp",
+      "back": "/gifts-v2/005-back.webp",
+      "names": {
+       "front": "Balance",
+       "back": "Glass Ingots"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "glass-ingots",
+        "name": "Glass Ingots",
+        "values": [
+         3,
+         7,
+         12
+        ],
+        "images": [
+         "/assets/gift-stacks/glass-ingots-1.webp",
+         "/assets/gift-stacks/glass-ingots-2.webp",
+         "/assets/gift-stacks/glass-ingots-3.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "light",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 2,
+       "back": 3
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 3
+      }
+     },
+     {
+      "front": "/gifts-v2/044-front.webp",
+      "back": "/gifts-v2/044-back.webp",
+      "names": {
+       "front": "Common Thorax",
+       "back": "Cloth"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "cloth",
+        "name": "Cloth",
+        "values": [
+         2,
+         5,
+         9,
+         14
+        ],
+        "images": [
+         "/assets/gift-stacks/cloth-1.webp",
+         "/assets/gift-stacks/cloth-2.webp",
+         "/assets/gift-stacks/cloth-3.webp",
+         "/assets/gift-stacks/cloth-4.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "light",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 2,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/034-front.webp",
+      "back": "/gifts-v2/034-back.webp",
+      "names": {
+       "front": "Symposium Bowl",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": null,
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Luxury Unique",
+       "back": ""
+      },
+      "weights": {
+       "front": "light",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/055-front.webp",
+      "back": "/gifts-v2/055-back.webp",
+      "names": {
+       "front": "Tin Ingot",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "tin-ingot",
+        "name": "Tin Ingot",
+        "values": [
+         3,
+         6,
+         10
+        ],
+        "images": [
+         "/assets/gift-stacks/tin-ingot-1.webp",
+         "/assets/gift-stacks/tin-ingot-2.webp",
+         "/assets/gift-stacks/tin-ingot-3.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/025-front.webp",
+      "back": "/gifts-v2/025-back.webp",
+      "names": {
+       "front": "Resin",
+       "back": "Gold Chalice"
+      },
+      "stacking": {
+       "front": {
+        "key": "resin",
+        "name": "Resin",
+        "values": [
+         3,
+         6,
+         9
+        ],
+        "images": [
+         "/assets/gift-stacks/resin-1.webp",
+         "/assets/gift-stacks/resin-2.webp",
+         "/assets/gift-stacks/resin-3.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": "Luxury Unique"
+      },
+      "weights": {
+       "front": "medium",
+       "back": "light"
+      },
+      "fame": {
+       "front": 3,
+       "back": 3
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 3
+      }
+     },
+     {
+      "front": "/gifts-v2/054-front.webp",
+      "back": "/gifts-v2/054-back.webp",
+      "names": {
+       "front": "Tin Ingot",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "tin-ingot",
+        "name": "Tin Ingot",
+        "values": [
+         3,
+         6,
+         10
+        ],
+        "images": [
+         "/assets/gift-stacks/tin-ingot-1.webp",
+         "/assets/gift-stacks/tin-ingot-2.webp",
+         "/assets/gift-stacks/tin-ingot-3.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/018-front.webp",
+      "back": "/gifts-v2/018-back.webp",
+      "names": {
+       "front": "Vessel Silver",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "vessel-silver",
+        "name": "Vessel Silver",
+        "values": [
+         3,
+         7
+        ],
+        "images": [
+         "/assets/gift-stacks/vessel-silver-1.webp",
+         "/assets/gift-stacks/vessel-silver-2.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": ""
+      },
+      "weights": {
+       "front": "medium",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/074-front.webp",
+      "back": "/gifts-v2/074-back.webp",
+      "names": {
+       "front": "Gold",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "gold",
+        "name": "Gold",
+        "values": [
+         4,
+         9,
+         15,
+         22
+        ],
+        "images": [
+         "/assets/gift-stacks/gold-1.webp",
+         "/assets/gift-stacks/gold-2.webp",
+         "/assets/gift-stacks/gold-3.webp",
+         "/assets/gift-stacks/gold-4.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Luxury Industrial",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 4,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 4,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/011-front.webp",
+      "back": "/gifts-v2/011-back.webp",
+      "names": {
+       "front": "Tortoise Shell",
+       "back": "Rhyton"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "rhyton",
+        "name": "Rhyton",
+        "values": [
+         2,
+         3,
+         6,
+         10
+        ],
+        "images": [
+         "/assets/gift-stacks/rhyton-1.webp",
+         "/assets/gift-stacks/rhyton-2.webp",
+         "/assets/gift-stacks/rhyton-3.webp",
+         "/assets/gift-stacks/rhyton-4.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": "Foodstuffs"
+      },
+      "weights": {
+       "front": "medium",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 2,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/032-front.webp",
+      "back": "/gifts-v2/032-back.webp",
+      "names": {
+       "front": "Scarab Of Nefertiti",
+       "back": "Lekythion"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "lekythion",
+        "name": "Lekythion",
+        "values": [
+         2,
+         5,
+         9
+        ],
+        "images": [
+         "/assets/gift-stacks/lekythion-1.webp",
+         "/assets/gift-stacks/lekythion-2.webp",
+         "/assets/gift-stacks/lekythion-3.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Luxury Unique",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "light",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 2,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/083-front.webp",
+      "back": "/gifts-v2/083-back.webp",
+      "names": {
+       "front": "Goat",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": null,
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "",
+       "back": ""
+      },
+      "weights": {
+       "front": "medium",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 0,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/048-front.webp",
+      "back": "/gifts-v2/048-back.webp",
+      "names": {
+       "front": "Copper Ingot",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "copper-ingot",
+        "name": "Copper Ingot",
+        "values": [
+         2,
+         5,
+         9,
+         14
+        ],
+        "images": [
+         "/assets/gift-stacks/copper-ingot-1.webp",
+         "/assets/gift-stacks/copper-ingot-2.webp",
+         "/assets/gift-stacks/copper-ingot-3.webp",
+         "/assets/gift-stacks/copper-ingot-4.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 2,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/029-front.webp",
+      "back": "/gifts-v2/029-back.webp",
+      "names": {
+       "front": "Gold Rhyton",
+       "back": "Amphora Three"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "amphora-three",
+        "name": "Amphora Three",
+        "values": [
+         2,
+         3,
+         5,
+         8
+        ],
+        "images": [
+         "/assets/gift-stacks/amphora-three-1.webp",
+         "/assets/gift-stacks/amphora-three-2.webp",
+         "/assets/gift-stacks/amphora-three-3.webp",
+         "/assets/gift-stacks/amphora-three-4.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Luxury Unique",
+       "back": "Foodstuffs"
+      },
+      "weights": {
+       "front": "light",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/016-front.webp",
+      "back": "/gifts-v2/016-back.webp",
+      "names": {
+       "front": "Lapis Lazuli Cylinder Seal",
+       "back": "Rhyton"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "rhyton",
+        "name": "Rhyton",
+        "values": [
+         2,
+         3,
+         6,
+         10
+        ],
+        "images": [
+         "/assets/gift-stacks/rhyton-1.webp",
+         "/assets/gift-stacks/rhyton-2.webp",
+         "/assets/gift-stacks/rhyton-3.webp",
+         "/assets/gift-stacks/rhyton-4.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": "Foodstuffs"
+      },
+      "weights": {
+       "front": "light",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/024-front.webp",
+      "back": "/gifts-v2/024-back.webp",
+      "names": {
+       "front": "Resin",
+       "back": "Tripod Two"
+      },
+      "stacking": {
+       "front": {
+        "key": "resin",
+        "name": "Resin",
+        "values": [
+         3,
+         6,
+         9
+        ],
+        "images": [
+         "/assets/gift-stacks/resin-1.webp",
+         "/assets/gift-stacks/resin-2.webp",
+         "/assets/gift-stacks/resin-3.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": "Luxury Unique"
+      },
+      "weights": {
+       "front": "medium",
+       "back": "light"
+      },
+      "fame": {
+       "front": 3,
+       "back": 3
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 3
+      }
+     },
+     {
+      "front": "/gifts-v2/060-front.webp",
+      "back": "/gifts-v2/060-back.webp",
+      "names": {
+       "front": "Cedar",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "cedar",
+        "name": "Cedar",
+        "values": [
+         3,
+         7,
+         12
+        ],
+        "images": [
+         "/assets/gift-stacks/cedar-1.webp",
+         "/assets/gift-stacks/cedar-2.webp",
+         "/assets/gift-stacks/cedar-3.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/008-front.webp",
+      "back": "/gifts-v2/008-back.webp",
+      "names": {
+       "front": "Tablet",
+       "back": "Glass Ingots"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "glass-ingots",
+        "name": "Glass Ingots",
+        "values": [
+         3,
+         7,
+         12
+        ],
+        "images": [
+         "/assets/gift-stacks/glass-ingots-1.webp",
+         "/assets/gift-stacks/glass-ingots-2.webp",
+         "/assets/gift-stacks/glass-ingots-3.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "light",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 2,
+       "back": 3
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 3
+      }
+     },
+     {
+      "front": "/gifts-v2/021-front.webp",
+      "back": "/gifts-v2/021-back.webp",
+      "names": {
+       "front": "Spices",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "spices",
+        "name": "Spices",
+        "values": [
+         3,
+         7,
+         12
+        ],
+        "images": [
+         "/assets/gift-stacks/spices-1.webp",
+         "/assets/gift-stacks/spices-2.webp",
+         "/assets/gift-stacks/spices-3.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Knowledge and Ritual",
+       "back": ""
+      },
+      "weights": {
+       "front": "medium",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 3,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 3,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/067-front.webp",
+      "back": "/gifts-v2/067-back.webp",
+      "names": {
+       "front": "Amphora Three",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "amphora-three",
+        "name": "Amphora Three",
+        "values": [
+         2,
+         3,
+         5,
+         8
+        ],
+        "images": [
+         "/assets/gift-stacks/amphora-three-1.webp",
+         "/assets/gift-stacks/amphora-three-2.webp",
+         "/assets/gift-stacks/amphora-three-3.webp",
+         "/assets/gift-stacks/amphora-three-4.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Foodstuffs",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 2,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/038-front.webp",
+      "back": "/gifts-v2/038-back.webp",
+      "names": {
+       "front": "Sword",
+       "back": "Cloth"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "cloth",
+        "name": "Cloth",
+        "values": [
+         2,
+         5,
+         9,
+         14
+        ],
+        "images": [
+         "/assets/gift-stacks/cloth-1.webp",
+         "/assets/gift-stacks/cloth-2.webp",
+         "/assets/gift-stacks/cloth-3.webp",
+         "/assets/gift-stacks/cloth-4.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "light",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 2,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/035-front.webp",
+      "back": "/gifts-v2/035-back.webp",
+      "names": {
+       "front": "Vessel Blue",
+       "back": "Lekythion"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "lekythion",
+        "name": "Lekythion",
+        "values": [
+         2,
+         5,
+         9
+        ],
+        "images": [
+         "/assets/gift-stacks/lekythion-1.webp",
+         "/assets/gift-stacks/lekythion-2.webp",
+         "/assets/gift-stacks/lekythion-3.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Luxury Unique",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "light",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 2,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/027-front.webp",
+      "back": "/gifts-v2/027-back.webp",
+      "names": {
+       "front": "Carnelian Beads",
+       "back": "Kantharos"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "kantharos",
+        "name": "Kantharos",
+        "values": [
+         2,
+         5,
+         9
+        ],
+        "images": [
+         "/assets/gift-stacks/kantharos-1.webp",
+         "/assets/gift-stacks/kantharos-2.webp",
+         "/assets/gift-stacks/kantharos-3.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Luxury Unique",
+       "back": "Luxury Industrial"
+      },
+      "weights": {
+       "front": "light",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 2,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 2,
+       "back": 2
+      }
+     },
+     {
+      "front": "/gifts-v2/072-front.webp",
+      "back": "/gifts-v2/072-back.webp",
+      "names": {
+       "front": "Gold",
+       "back": "Sea People"
+      },
+      "stacking": {
+       "front": {
+        "key": "gold",
+        "name": "Gold",
+        "values": [
+         4,
+         9,
+         15,
+         22
+        ],
+        "images": [
+         "/assets/gift-stacks/gold-1.webp",
+         "/assets/gift-stacks/gold-2.webp",
+         "/assets/gift-stacks/gold-3.webp",
+         "/assets/gift-stacks/gold-4.webp"
+        ]
+       },
+       "back": null
+      },
+      "allianceCategories": {
+       "front": "Luxury Industrial",
+       "back": ""
+      },
+      "weights": {
+       "front": "heavy",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 4,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 4,
+       "back": 0
+      }
+     },
+     {
+      "front": "/gifts-v2/057-front.webp",
+      "back": "/gifts-v2/057-back.webp",
+      "names": {
+       "front": "Rope",
+       "back": "Fruits"
+      },
+      "stacking": {
+       "front": null,
+       "back": {
+        "key": "fruits",
+        "name": "Fruits",
+        "values": [
+         2,
+         4,
+         6,
+         8
+        ],
+        "images": [
+         "/assets/gift-stacks/fruits-1.webp",
+         "/assets/gift-stacks/fruits-2.webp",
+         "/assets/gift-stacks/fruits-3.webp",
+         "/assets/gift-stacks/fruits-4.webp"
+        ]
+       }
+      },
+      "allianceCategories": {
+       "front": "Military",
+       "back": "Foodstuffs"
+      },
+      "weights": {
+       "front": "medium",
+       "back": "heavy"
+      },
+      "fame": {
+       "front": 0,
+       "back": 2
+      },
+      "themeFame": {
+       "front": 0,
+       "back": 2
+      }
+     }
+    ],
+    "discard": [],
+    "faceUp": false
+   },
+   "experts": {
+    "draw": [
+     {
+      "name": "Expert Helmsman",
+      "kind": "expert",
+      "front": "/experts/expert-helmsman.webp",
+      "back": "/experts/expert-helmsman.webp",
+      "weights": {
+       "front": "medium",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 0,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 0,
+       "back": 0
+      }
+     },
+     {
+      "name": "Famous Singer",
+      "kind": "expert",
+      "front": "/experts/famous-singer.webp",
+      "back": "/experts/famous-singer.webp",
+      "weights": {
+       "front": "medium",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 0,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 0,
+       "back": 0
+      }
+     },
+     {
+      "name": "Chief Herald",
+      "kind": "expert",
+      "front": "/experts/chief-herald.webp",
+      "back": "/experts/chief-herald.webp",
+      "weights": {
+       "front": "medium",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 0,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 0,
+       "back": 0
+      }
+     },
+     {
+      "name": "Expert Healer",
+      "kind": "expert",
+      "front": "/experts/expert-healer.webp",
+      "back": "/experts/expert-healer.webp",
+      "weights": {
+       "front": "medium",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 0,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 0,
+       "back": 0
+      }
+     },
+     {
+      "name": "Master Archer",
+      "kind": "expert",
+      "front": "/experts/master-archer.webp",
+      "back": "/experts/master-archer.webp",
+      "weights": {
+       "front": "medium",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 0,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 0,
+       "back": 0
+      }
+     },
+     {
+      "name": "Master Navigator",
+      "kind": "expert",
+      "front": "/experts/master-navigator.webp",
+      "back": "/experts/master-navigator.webp",
+      "weights": {
+       "front": "medium",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 0,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 0,
+       "back": 0
+      }
+     },
+     {
+      "name": "Fugitive Diviner",
+      "kind": "expert",
+      "front": "/experts/fugitive-diviner.webp",
+      "back": "/experts/fugitive-diviner.webp",
+      "weights": {
+       "front": "medium",
+       "back": "medium"
+      },
+      "fame": {
+       "front": 0,
+       "back": 0
+      },
+      "themeFame": {
+       "front": 0,
+       "back": 0
+      }
+     }
+    ],
+    "discard": [],
+    "faceUp": false
+   }
+  },
+  "boardGifts": {},
+  "giftLock": false,
+  "voyages": {
+   "green": "summer-11",
+   "red": "summer-7",
+   "blue": "summer-14"
+  },
+  "voyageInPlay": {
+   "green": "/cards/voyage/043-summer-11.webp",
+   "red": "/cards/voyage/039-summer-07.webp",
+   "blue": "/cards/voyage/046-summer-14.webp"
+  },
+  "storm": {
+   "x": 0.7501366867140514,
+   "y": 0.5191836734693878
+  },
+  "shuffleState": {
+   "seed": "d4b8fabca8f88bd38404035b6f65c54656ba20fad4c1a6cf9756a2f1e4331736",
+   "counter": 302
+  },
+  "hospitalityCatalogVersion": 1,
+  "game": {
+   "helenWilling": true,
+   "turn": 1,
+   "season": "summer",
+   "phase": "voyage",
+   "activePlayer": "red",
+   "players": {
+    "yellow": {
+     "voyageHand": [
+      "/cards/voyage/034-summer-02.webp",
+      "/cards/voyage/038-summer-06.webp"
+     ],
+     "cargo": [
+      {
+       "front": "/gifts-v2/062-front.webp",
+       "back": "/gifts-v2/062-back.webp",
+       "names": {
+        "front": "Fruits",
+        "back": "Sea People"
+       },
+       "stacking": {
+        "front": {
+         "key": "fruits",
+         "name": "Fruits",
+         "values": [
+          2,
+          4,
+          6,
+          8
+         ],
+         "images": [
+          "/assets/gift-stacks/fruits-1.webp",
+          "/assets/gift-stacks/fruits-2.webp",
+          "/assets/gift-stacks/fruits-3.webp",
+          "/assets/gift-stacks/fruits-4.webp"
+         ]
+        },
+        "back": null
+       },
+       "allianceCategories": {
+        "front": "Foodstuffs",
+        "back": ""
+       },
+       "weights": {
+        "front": "heavy",
+        "back": "heavy"
+       },
+       "fame": {
+        "front": 2,
+        "back": 2
+       },
+       "themeFame": {
+        "front": 2,
+        "back": 2
+       },
+       "id": "80eff68d185dc808600f21ee",
+       "faceUp": true,
+       "slot": "gift-4"
+      },
+      {
+       "front": "/gifts-v2/077-front.webp",
+       "back": "/gifts-v2/077-back.webp",
+       "names": {
+        "front": "Ivory Raw",
+        "back": "Sea People"
+       },
+       "stacking": {
+        "front": {
+         "key": "ivory-raw",
+         "name": "Ivory Raw",
+         "values": [
+          4,
+          9,
+          15
+         ],
+         "images": [
+          "/assets/gift-stacks/ivory-raw-1.webp",
+          "/assets/gift-stacks/ivory-raw-2.webp",
+          "/assets/gift-stacks/ivory-raw-3.webp"
+         ]
+        },
+        "back": null
+       },
+       "allianceCategories": {
+        "front": "Luxury Industrial",
+        "back": ""
+       },
+       "weights": {
+        "front": "medium",
+        "back": "heavy"
+       },
+       "fame": {
+        "front": 4,
+        "back": 2
+       },
+       "themeFame": {
+        "front": 4,
+        "back": 2
+       },
+       "id": "a079ff40e266a5e6442df76e",
+       "faceUp": true,
+       "slot": "gift-2"
+      },
+      {
+       "front": "/gifts-v2/064-front.webp",
+       "back": "/gifts-v2/064-back.webp",
+       "names": {
+        "front": "Vessel Red",
+        "back": "Sea People"
+       },
+       "stacking": {
+        "front": {
+         "key": "vessel-red",
+         "name": "Vessel Red",
+         "values": [
+          2,
+          4,
+          7,
+          10
+         ],
+         "images": [
+          "/assets/gift-stacks/vessel-red-1.webp",
+          "/assets/gift-stacks/vessel-red-2.webp",
+          "/assets/gift-stacks/vessel-red-3.webp",
+          "/assets/gift-stacks/vessel-red-4.webp"
+         ]
+        },
+        "back": null
+       },
+       "allianceCategories": {
+        "front": "Foodstuffs",
+        "back": ""
+       },
+       "weights": {
+        "front": "heavy",
+        "back": "heavy"
+       },
+       "fame": {
+        "front": 2,
+        "back": 0
+       },
+       "themeFame": {
+        "front": 2,
+        "back": 0
+       },
+       "id": "d2ec3e4fcc58040eca607375",
+       "faceUp": false,
+       "slot": "gift-5"
+      },
+      {
+       "front": "/gifts-v2/084-front.webp",
+       "back": "/gifts-v2/084-back.webp",
+       "names": {
+        "front": "Goat",
+        "back": "Sea People"
+       },
+       "stacking": {
+        "front": null,
+        "back": null
+       },
+       "allianceCategories": {
+        "front": "",
+        "back": ""
+       },
+       "weights": {
+        "front": "medium",
+        "back": "heavy"
+       },
+       "fame": {
+        "front": 0,
+        "back": 2
+       },
+       "themeFame": {
+        "front": 3,
+        "back": 2
+       },
+       "id": "6319096f3ca204d034d5953c",
+       "faceUp": true,
+       "slot": "gift-8"
+      },
+      {
+       "front": "/gifts-v2/020-front.webp",
+       "back": "/gifts-v2/020-back.webp",
+       "names": {
+        "front": "Spices",
+        "back": "Sea People"
+       },
+       "stacking": {
+        "front": {
+         "key": "spices",
+         "name": "Spices",
+         "values": [
+          3,
+          7,
+          12
+         ],
+         "images": [
+          "/assets/gift-stacks/spices-1.webp",
+          "/assets/gift-stacks/spices-2.webp",
+          "/assets/gift-stacks/spices-3.webp"
+         ]
+        },
+        "back": null
+       },
+       "allianceCategories": {
+        "front": "Knowledge and Ritual",
+        "back": ""
+       },
+       "weights": {
+        "front": "medium",
+        "back": "heavy"
+       },
+       "fame": {
+        "front": 3,
+        "back": 2
+       },
+       "themeFame": {
+        "front": 3,
+        "back": 2
+       },
+       "id": "f3ef21fb3518bc6ab296a512",
+       "faceUp": true,
+       "slot": "gift-3"
+      },
+      {
+       "front": "/gifts-v2/037-front.webp",
+       "back": "/gifts-v2/037-back.webp",
+       "names": {
+        "front": "Shield",
+        "back": "Rhyton"
+       },
+       "stacking": {
+        "front": null,
+        "back": {
+         "key": "rhyton",
+         "name": "Rhyton",
+         "values": [
+          2,
+          3,
+          6,
+          10
+         ],
+         "images": [
+          "/assets/gift-stacks/rhyton-1.webp",
+          "/assets/gift-stacks/rhyton-2.webp",
+          "/assets/gift-stacks/rhyton-3.webp",
+          "/assets/gift-stacks/rhyton-4.webp"
+         ]
+        }
+       },
+       "allianceCategories": {
+        "front": "Military",
+        "back": "Foodstuffs"
+       },
+       "weights": {
+        "front": "light",
+        "back": "heavy"
+       },
+       "fame": {
+        "front": 2,
+        "back": 2
+       },
+       "themeFame": {
+        "front": 2,
+        "back": 2
+       },
+       "id": "866ee35a2bba52c64fe987e3",
+       "faceUp": true,
+       "slot": "gift-1"
+      },
+      {
+       "id": "019800c0fa02ee091e2b8bd3",
+       "kind": "damage",
+       "front": "/assets/tokens/damage.webp",
+       "back": "/assets/tokens/damage.webp",
+       "weights": {
+        "front": "heavy",
+        "back": "heavy"
+       },
+       "faceUp": true,
+       "slot": "gift-6"
+      }
+     ],
+     "themeHand": [
+      "/cards/theme/013-night-attack.webp"
+     ],
+     "voyageSeas": [
+      "lykion-pelagos",
+      "libykon-pelagos"
+     ],
+     "voyageThemePending": true,
+     "masterShipwork": "/cards/theme/043-master-shipwork.webp",
+     "voyageStarted": true,
+     "voyageDone": false,
+     "encounterPalace": "libya",
+     "voyageDelays": 0,
+     "voyageDelayTotal": 0,
+     "shipwrecked": false,
+     "voyagePlay": 3,
+     "lastThemeDraw": null,
+     "voyageRotation": 0,
+     "voyageTrail": [
+      [
+       "0,3",
+       "1,4",
+       "2,5",
+       "3,6"
+      ]
+     ]
+    },
+    "green": {
+     "voyageHand": [
+      "/cards/voyage/044-summer-12.webp",
+      "/cards/voyage/048-summer-16.webp",
+      "/cards/voyage/043-summer-11.webp"
+     ],
+     "cargo": [
+      {
+       "id": "ad95f72f26644b68045f1636",
+       "kind": "damage",
+       "front": "/assets/tokens/damage.webp",
+       "back": "/assets/tokens/damage-medium.webp",
+       "weights": {
+        "front": "heavy",
+        "back": "medium"
+       },
+       "faceUp": false,
+       "slot": "gift-2"
+      }
+     ],
+     "themeHand": [],
+     "voyageSeas": [
+      "lykion-pelagos",
+      "libykon-pelagos",
+      "aigyption-pelagos",
+      "pelagos-tyron"
+     ],
+     "voyageThemePending": true,
+     "voyageStarted": true,
+     "voyageDone": false,
+     "encounterPalace": "tyre",
+     "voyageDelays": 0,
+     "voyageDelayTotal": 0,
+     "shipwrecked": false,
+     "voyagePlay": 2,
+     "lastThemeDraw": null,
+     "voyageRotation": 0,
+     "voyageTrail": [
+      [
+       "0,3",
+       "1,3",
+       "2,3",
+       "3,3",
+       "4,3"
+      ]
+     ]
+    },
+    "red": {
+     "voyageHand": [
+      "/cards/voyage/035-summer-03.webp",
+      "/cards/voyage/040-summer-08.webp",
+      "/cards/voyage/039-summer-07.webp"
+     ],
+     "cargo": [
+      {
+       "id": "c4af84beeba88c19d4ee6d9f",
+       "kind": "damage",
+       "front": "/assets/tokens/damage.webp",
+       "back": "/assets/tokens/damage-medium.webp",
+       "weights": {
+        "front": "heavy",
+        "back": "medium"
+       },
+       "faceUp": false,
+       "slot": "gift-2"
+      }
+     ],
+     "themeHand": [],
+     "voyageSeas": [
+      "lykion-pelagos",
+      "libykon-pelagos",
+      "aigyption-pelagos",
+      "pelagos-tyron",
+      "issikon-pelagos"
+     ],
+     "voyageThemePending": true,
+     "voyageStarted": true,
+     "voyageDone": false,
+     "encounterPalace": "house-of-mopsos",
+     "voyageDelays": 0,
+     "voyageDelayTotal": 0,
+     "shipwrecked": false,
+     "voyagePlay": 2,
+     "lastThemeDraw": null,
+     "voyageRotation": 0,
+     "voyageTrail": [
+      [
+       "0,3",
+       "1,4"
+      ]
+     ]
+    },
+    "blue": {
+     "voyageHand": [
+      "/cards/voyage/041-summer-09.webp",
+      "/cards/voyage/046-summer-14.webp",
+      "/cards/voyage/042-summer-10.webp"
+     ],
+     "cargo": [
+      {
+       "id": "cdcbee9c375ea0d93f645d0a",
+       "kind": "damage",
+       "front": "/assets/tokens/damage-medium.webp",
+       "back": "/assets/tokens/swept.webp",
+       "weights": {
+        "front": "medium",
+        "back": "swept"
+       },
+       "faceUp": true,
+       "slot": "gift-2"
+      },
+      {
+       "id": "de318612e0f12986050877ce",
+       "kind": "damage",
+       "front": "/assets/tokens/damage-medium.webp",
+       "back": "/assets/tokens/swept.webp",
+       "weights": {
+        "front": "medium",
+        "back": "swept"
+       },
+       "faceUp": true,
+       "slot": "gift-8"
+      }
+     ],
+     "themeHand": [],
+     "voyageSeas": [
+      "lykion-pelagos",
+      "libykon-pelagos",
+      "aigyption-pelagos",
+      "pelagos-tyron"
+     ],
+     "voyageThemePending": true,
+     "voyageStarted": true,
+     "voyageDone": false,
+     "encounterPalace": "enkomi",
+     "voyageDelays": 0,
+     "voyageDelayTotal": 0,
+     "shipwrecked": false,
+     "voyagePlay": 2,
+     "lastThemeDraw": null,
+     "voyageRotation": 0,
+     "voyageTrail": [
+      [
+       "0,3",
+       "1,3",
+       "2,3",
+       "3,3",
+       "4,3",
+       "5,3"
+      ]
+     ]
+    }
+   },
+   "palaceId": null,
+   "encounter": null,
+   "helens": [
+    {
+     "id": "helen-4",
+     "x": 0.8868234007654456,
+     "y": 0.4416326530612245,
+     "identity": "illusion",
+     "palaceId": "byblos"
+    },
+    {
+     "id": "helen-1",
+     "x": 0.7944231820667031,
+     "y": 0.10204081632653061,
+     "identity": "helen",
+     "palaceId": "house-of-mopsos"
+    },
+    {
+     "id": "helen-2",
+     "x": 0.8868234007654456,
+     "y": 0.3093877551020408,
+     "identity": "illusion",
+     "palaceId": "ugarit"
+    },
+    {
+     "id": "helen-10",
+     "x": 0.565882996172772,
+     "y": 0.9714285714285714,
+     "identity": "illusion",
+     "palaceId": "thebes"
+    },
+    {
+     "id": "helen-3",
+     "x": 0.7014762165117551,
+     "y": 0.3812244897959184,
+     "identity": "illusion",
+     "palaceId": "enkomi"
+    },
+    {
+     "id": "helen-8",
+     "x": 0.06287588846364134,
+     "y": 0.8130612244897959,
+     "identity": "illusion",
+     "palaceId": "libya"
+    },
+    {
+     "id": "helen-9",
+     "x": 0.793329688354292,
+     "y": 0.8555102040816327,
+     "identity": "illusion",
+     "palaceId": "askalon"
+    },
+    {
+     "id": "helen-6",
+     "x": 0.8764352104975396,
+     "y": 0.5159183673469387,
+     "identity": "illusion",
+     "palaceId": "sidon"
+    },
+    {
+     "id": "helen-7",
+     "x": 0.839803171131766,
+     "y": 0.7918367346938775,
+     "identity": "illusion",
+     "palaceId": "ashdod"
+    },
+    {
+     "id": "helen-5",
+     "identity": "illusion",
+     "owner": "yellow"
+    }
+   ],
+   "playerOrder": [
+    "yellow",
+    "green",
+    "red",
+    "blue"
+   ],
+   "roundPhase": "voyage",
+   "palaceArrivals": [
+    {
+     "player": "red",
+     "palaceId": "house-of-mopsos"
+    },
+    {
+     "player": "yellow",
+     "palaceId": "libya"
+    },
+    {
+     "player": "green",
+     "palaceId": "tyre"
+    },
+    {
+     "player": "blue",
+     "palaceId": "enkomi"
+    }
+   ],
+   "seasonColor": "#e99d22",
+   "voyagePlay": 2,
+   "helenYearCard": "/cards/helen-year/001-summer.webp",
+   "doldrums": false,
+   "shiftingWind": false,
+   "hiddenPalaces": {},
+   "voyageStage": "resolve",
+   "voyageCommitted": {
+    "yellow": "/cards/voyage/047-summer-15.webp",
+    "green": "/cards/voyage/043-summer-11.webp",
+    "red": "/cards/voyage/039-summer-07.webp",
+    "blue": "/cards/voyage/046-summer-14.webp"
+   },
+   "voyageResolution": [
+    "red",
+    "green",
+    "blue"
+   ],
+   "upkeep": null,
+   "helenLook": null,
+   "oracleChoice": null,
+   "diplomacy": null,
+   "sack": null,
+   "palaceChoice": null,
+   "encounterStep": null,
+   "helenResult": null,
+   "handoff": null,
+   "helenLooked": null,
+   "voyageResolutionOrder": [
+    "yellow",
+    "red",
+    "green",
+    "blue"
+   ]
+  },
+  "excludedThemeCards": [],
+  "themeCatalogVersion": 6
+ }
+}

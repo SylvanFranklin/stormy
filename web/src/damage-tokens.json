@@ -1,0 +1,17 @@
+[
+  {
+    "weight": "heavy",
+    "quantity": 24,
+    "image": "/assets/tokens/damage.webp"
+  },
+  {
+    "weight": "medium",
+    "quantity": 17,
+    "image": "/assets/tokens/damage-medium.webp"
+  },
+  {
+    "weight": "light",
+    "quantity": 4,
+    "image": "/assets/tokens/damage-light.webp"
+  }
+]

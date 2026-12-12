@@ -1,0 +1,36 @@
+#let colors = (
+  cream: rgb("#F9F1DF"),
+  spring: rgb("#0E420D"),
+  summer: rgb("#E99D22"),
+  winter: rgb("#001f3f"),
+  autumn: rgb("#85144b"),
+  heavy: rgb("#252525"),
+  medium: rgb("#B4413E"),
+  light: rgb("#E99D22"),
+  // Hull colors sampled from typst/assets/art/ship-{color}.png.
+  odysseus: (light: rgb("#CBA097"), dark: rgb("#AF6151")),
+  menelaos: (light: rgb("#97C9AB"), dark: rgb("#8EAF9B")),
+  talthybius: (light: rgb("#B6D2EC"), dark: rgb("#6C9AC9")),
+  paris: (light: rgb("#EED4AA"), dark: rgb("#E7B35D")),
+  // Heroes not in the game yet. Their ships are hue shifts of the blue ship (scripts/recolor_ship.py).
+  agapenor: (light: rgb("#D5B6EC"), dark: rgb("#A26CC9")),
+  teukros: (light: rgb("#D1D2A2"), dark: rgb("#9A9D54")),
+  dmetor: (light: rgb("#C994A4"), dark: rgb("#8D4258")),
+  theme: rgb("#B4413E"),
+  hospitality: rgb("#4D9FF5"),
+  midnight: rgb("#000000").transparentize(20%),
+  fill: rgb("#F9F1DF"),
+  combat: (
+    offensive: rgb("#85144b"),
+    defensive: rgb("#0E420D"),
+    neutral: rgb("#001f3f"),
+  ),
+  categories: (
+    luxury-raw: rgb("#B8872F"),
+    luxury-finished: rgb("#6F4AA8"),
+    wine-and-oil: rgb("#8A1538"),
+    foodstuffs: rgb("#2F7D4A"),
+    knowledge-and-ritual: rgb("#325FA8"),
+    copper-industry: rgb("#B65A2A"),
+  ),
+)

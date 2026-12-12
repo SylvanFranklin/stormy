@@ -1,0 +1,26 @@
+Name A,Count,Color,Image A,Name B,Color,Image B
+Allied,5.0,,shieldandspear,Hostile,Blue,bloodlust
+Allied,5.0,,shieldandspear,Hostile,Orange,bloodlust
+Allied,5.0,,shieldandspear,Hostile,Green,bloodlust
+Allied,5.0,,shieldandspear,Hostile,Red,bloodlust
+New Foundation,5.0,Blue,city,Sacked Palace,generic,sack
+New Foundation,5.0,Orange,city,,generic,sack
+New Foundation,5.0,Green,city,,generic,sack
+New Foundation,5.0,Red,city,,generic,sack
+Slaves,15.0,generic,slaves,Ship Damage,generic,shipwreck
+TOTAL,55,,,,,
+60 SLUGS A SHEET,,,,,,
+RETIRED,,,,,,
+Region Visited,4.0,Blue,,Hostile,standard ship / text,
+Region Visited,5.0,Blue,,Allied,standard ship / text,
+Region Visited,4.0,Orange,,Hostile,standard ship / text,
+Region Visited,5.0,Orange,,Allied,standard ship / text,
+Region Visited,4.0,Green,,Hostile,standard ship / text,
+Region Visited,5.0,Green,,Allied,standard ship / text,
+Region Visited,4.0,Red,,Hostile,standard ship / text,
+Region Visited,5.0,Red,,Allied,standard ship / text,
+Captured,1.0,Blue,,Shipwrecked,,
+Captured,1.0,Orange,,Shipwrecked,,
+Captured,1.0,Green,,Shipwrecked,,
+Captured,1.0,Red,,Shipwrecked,,
+Amphikalypsis,2.0,Generic,,Blank,Blank?,

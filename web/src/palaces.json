@@ -1,0 +1,154 @@
+[
+  {
+    "id": "house-of-mopsos",
+    "name": "House of Mopsos",
+    "rank": 3,
+    "x": 1453,
+    "y": 125,
+    "node": "17,1"
+  },
+  {
+    "id": "nerabos",
+    "name": "Nerabos",
+    "rank": 2,
+    "x": 1698,
+    "y": 125,
+    "node": "20,1"
+  },
+  {
+    "id": "ura",
+    "name": "Ura",
+    "rank": 2,
+    "x": 1204,
+    "y": 208,
+    "node": "14,2"
+  },
+  {
+    "id": "awarna",
+    "name": "Awarna",
+    "rank": 2,
+    "x": 367,
+    "y": 218,
+    "node": "4,2"
+  },
+  {
+    "id": "ugarit",
+    "name": "Ugarit",
+    "rank": 3,
+    "x": 1622,
+    "y": 379,
+    "node": "19,4"
+  },
+  {
+    "id": "lapethos",
+    "name": "Lapethos",
+    "rank": 2,
+    "x": 1040,
+    "y": 467,
+    "node": "12,5"
+  },
+  {
+    "id": "enkomi",
+    "name": "Enkomi",
+    "rank": 4,
+    "x": 1283,
+    "y": 467,
+    "node": "15,5"
+  },
+  {
+    "id": "byblos",
+    "name": "Byblos",
+    "rank": 3,
+    "x": 1622,
+    "y": 541,
+    "node": "19,6"
+  },
+  {
+    "id": "kition",
+    "name": "Kition",
+    "rank": 2,
+    "x": 1204,
+    "y": 552,
+    "node": "14,6"
+  },
+  {
+    "id": "paphos",
+    "name": "Paphos",
+    "rank": 3,
+    "x": 869,
+    "y": 632,
+    "node": "10,7"
+  },
+  {
+    "id": "kourion",
+    "name": "Kourion",
+    "rank": 2,
+    "x": 1124,
+    "y": 632,
+    "node": "13,7"
+  },
+  {
+    "id": "sidon",
+    "name": "Sidon",
+    "rank": 2,
+    "x": 1603,
+    "y": 632,
+    "node": "19,7"
+  },
+  {
+    "id": "tyre",
+    "name": "Tyre",
+    "rank": 3,
+    "x": 1548,
+    "y": 730,
+    "node": "18,8"
+  },
+  {
+    "id": "ashdod",
+    "name": "Ashdod",
+    "rank": 2,
+    "x": 1536,
+    "y": 970,
+    "node": "18,11"
+  },
+  {
+    "id": "libya",
+    "name": "Libya",
+    "rank": 3,
+    "x": 115,
+    "y": 996,
+    "node": "1,11"
+  },
+  {
+    "id": "askalon",
+    "name": "Askalon",
+    "rank": 2,
+    "x": 1451,
+    "y": 1048,
+    "node": "17,12"
+  },
+  {
+    "id": "kanopos",
+    "name": "Kanopos",
+    "rank": 2,
+    "x": 869,
+    "y": 1080,
+    "node": "10,12"
+  },
+  {
+    "id": "thebes",
+    "name": "Thebes",
+    "rank": 5,
+    "x": 1035,
+    "y": 1190,
+    "node": "12,13"
+  },
+  {
+    "id": "pelusium",
+    "name": "Pelusium",
+    "rank": 2,
+    "x": 1205,
+    "y": 1140,
+    "node": "14,13"
+  }
+]

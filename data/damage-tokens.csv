@@ -1,0 +1,8 @@
+Front,Back,Quantity
+Heavy,Swept,10
+Medium,Swept,6
+Heavy,Medium,10
+Heavy ,Heavy,2
+Light,Heavy,2
+Light,Medium,1
+Light,Light,1

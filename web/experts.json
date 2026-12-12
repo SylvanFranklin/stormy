@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Expert Helmsman",
+    "kind": "expert",
+    "front": "/experts/expert-helmsman.webp",
+    "back": "/experts/expert-helmsman.webp",
+    "weights": {
+      "front": "medium",
+      "back": "medium"
+    },
+    "fame": {
+      "front": 0,
+      "back": 0
+    },
+    "themeFame": {
+      "front": 0,
+      "back": 0
+    }
+  },
+  {
+    "name": "Famous Singer",
+    "kind": "expert",
+    "front": "/experts/famous-singer.webp",
+    "back": "/experts/famous-singer.webp",
+    "weights": {
+      "front": "medium",
+      "back": "medium"
+    },
+    "fame": {
+      "front": 0,
+      "back": 0
+    },
+    "themeFame": {
+      "front": 0,
+      "back": 0
+    }
+  },
+  {
+    "name": "Chief Herald",
+    "kind": "expert",
+    "front": "/experts/chief-herald.webp",
+    "back": "/experts/chief-herald.webp",
+    "weights": {
+      "front": "medium",
+      "back": "medium"
+    },
+    "fame": {
+      "front": 0,
+      "back": 0
+    },
+    "themeFame": {
+      "front": 0,
+      "back": 0
+    }
+  },
+  {
+    "name": "Expert Healer",
+    "kind": "expert",
+    "front": "/experts/expert-healer.webp",
+    "back": "/experts/expert-healer.webp",
+    "weights": {
+      "front": "medium",
+      "back": "medium"
+    },
+    "fame": {
+      "front": 0,
+      "back": 0
+    },
+    "themeFame": {
+      "front": 0,
+      "back": 0
+    }
+  },
+  {
+    "name": "Master Archer",
+    "kind": "expert",
+    "front": "/experts/master-archer.webp",
+    "back": "/experts/master-archer.webp",
+    "weights": {
+      "front": "medium",
+      "back": "medium"
+    },
+    "fame": {
+      "front": 0,
+      "back": 0
+    },
+    "themeFame": {
+      "front": 0,
+      "back": 0
+    }
+  },
+  {
+    "name": "Master Navigator",
+    "kind": "expert",
+    "front": "/experts/master-navigator.webp",
+    "back": "/experts/master-navigator.webp",
+    "weights": {
+      "front": "medium",
+      "back": "medium"
+    },
+    "fame": {
+      "front": 0,
+      "back": 0
+    },
+    "themeFame": {
+      "front": 0,
+      "back": 0
+    }
+  },
+  {
+    "name": "Fugitive Diviner",
+    "kind": "expert",
+    "front": "/experts/fugitive-diviner.webp",
+    "back": "/experts/fugitive-diviner.webp",
+    "weights": {
+      "front": "medium",
+      "back": "medium"
+    },
+    "fame": {
+      "front": 0,
+      "back": 0
+    },
+    "themeFame": {
+      "front": 0,
+      "back": 0
+    }
+  }
+]

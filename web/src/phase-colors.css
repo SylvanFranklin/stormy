@@ -1,0 +1,24 @@
+/* Phase aliases for the shared colors in colors.css. */
+:root {
+  --phase-arrival: var(--phase-turquoise);
+  --phase-pre-voyage: var(--phase-turquoise);
+  --phase-encounter: var(--phase-hosting);
+  --phase-hosting: var(--season-spring);
+  --phase-helen: var(--season-winter);
+  --phase-paris-setup: var(--paris-dark);
+  --phase-diplomacy: var(--season-winter);
+  --phase-sack: var(--odysseus-dark);
+}
+
+/* Resolve season-dependent colors where the current season is set. */
+:root, .tabletop {
+  --phase-voyage: var(--season-color, var(--season-winter));
+  --phase-end: var(--phase-voyage);
+  --phase-voyage-1: var(--phase-voyage);
+  --phase-voyage-2: color-mix(in srgb, var(--phase-voyage), black 20%);
+  --phase-voyage-3: color-mix(in srgb, var(--phase-voyage), black 40%);
+  --phase-voyage-4: color-mix(in srgb, var(--phase-voyage), black 60%);
+  --phase-storm: var(--phase-voyage);
+  --phase-shipwreck: var(--phase-storm);
+  --phase-repair: var(--gift-heavy);
+}

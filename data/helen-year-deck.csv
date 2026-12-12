@@ -1,0 +1,15 @@
+NAME,COUNT,ART,TEXT,FLAVOR TEXT
+Summer,1,SHIP RED,Use the summer Voyage Deck. All players draw an additional gift during hospitality. ,
+Autumn,1,SHIP BLUE,Use the autumn Voyage Deck. All Diplomacy attempts are made at a +1 bonus.,
+Winter,1,SHIP GREEN,Use the winter Voyage Deck. All Sack Palace Attempts are made at a +1 bonus.,
+Spring,1,SHIP ORANGE,"Use the spring Voyage Deck. Players may now leave the board by sailing into the ""To Greece and Troy"" box at the Western edge of the board.",
+Helen Willing,5,WILLING,,"Helen, excelling / all people in beauty by far, her all-noble husband / leaving, went sailing off towards Troy, / and of neither child nor beloved parents / had she any thought at all (Sappho fr. 16)."
+Helen Unwilling,5,UNWILLING,,
+Helen Escapes,1,ESCAPE,"If Helen is Unwilling, Menelaus may remove a Helen from a Ship or Palace. ",
+Helen Escapes,1,ESCAPE,"If Helen is Unwilling, Paris may remove a Helen from a Ship or Palace. ",
+Helen Escapes,1,ESCAPE,"If Helen is Unwilling, Odysseus may remove a Helen from a Ship or Palace. ",
+Helen Escapes,1,ESCAPE,"If Helen is Unwilling, Talthybius may remove a Helen from a Ship or Palace. ",
+Pleisthenes,1,AGAUOS,Menelaus loses 25 Fame at end of game unless he has defeated Paris in Trial Combat.,"The arranger of the Cypriot Histories says Pleisthenes (sc. was the son of Helen and Menelaos), with whom Agauos, the son born by her to Paris, also arrived to Cyprus (Schol. Eur. _Andr._ 898)."
+Agauos,1,AGAUOS,"If drawn in spring or winter, the Hero controlling the real Helen gains 25 Fame at game end.","The arranger of the Cypriot Histories says Pleisthenes (sc. was the son of Helen and Menelaos), with whom Agauos, the son born by her to Paris, also arrived to Cyprus (Schol. Eur. _Andr._ 898)."
+Hermes,1,HERMES2,"Randomly rearrange all Helens between Palaces in Cyprus, Syria, and Hatti.","Hermes, as I was gathering in my mantle fresh / petals of roses to take them to /Athena’s great House of Bronze, /abducted me across the sky /into this forsaken land / depositing me, a wretched quarrel, / a quarrel of Greece for Priam’s sons (Eur. _Hel._244–50)."
+Hermes,1,HERMES2,"Randomly rearrange all Helens between Palaces in Egypt, Philistia, and Phoenicia.","᾽Tis not true, this story— / You did not go on well-benched ships / Nor even reach the towers of Troy (Stesichorus fr. 192)."

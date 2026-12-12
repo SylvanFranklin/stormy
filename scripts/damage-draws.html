@@ -1,0 +1,84 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Damage token draws</title>
+<!-- One-off test page. Open the file in a browser. The pool is a copy of data/damage-tokens.csv. -->
+<style>
+  body { margin: 24px; background: #14202e; color: #f4ead6; font: 15px/1.4 system-ui, sans-serif; }
+  header { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 16px; }
+  h1 { font-size: 20px; margin: 0 12px 0 0; }
+  button, input { font: inherit; padding: 6px 12px; border-radius: 6px; border: 1px solid #f4ead6; background: #24364b; color: inherit; }
+  button { cursor: pointer; }
+  input { width: 4em; }
+  #draws { display: grid; grid-template-columns: repeat(auto-fill, minmax(560px, 1fr)); gap: 12px; }
+  .draw { background: #1d2c3e; border-radius: 10px; padding: 10px 12px; }
+  .draw h2 { font-size: 13px; font-weight: 600; margin: 0 0 6px; opacity: .8; }
+  .row { display: flex; gap: 8px; }
+  .token { flex: 1; text-align: center; cursor: pointer; user-select: none; }
+  .token img { width: 100%; max-width: 96px; display: block; margin: 0 auto; transition: transform .15s; }
+  .token:hover img { transform: scale(1.06); }
+  .token.flipped img { outline: 2px dashed #f4ead6; outline-offset: 2px; border-radius: 50%; }
+  .token span { font-size: 11px; opacity: .75; }
+</style>
+<header>
+  <h1>Damage token draws</h1>
+  <label>Draws <input id="count" type="number" min="1" max="200" value="12"></label>
+  <label>Tokens <input id="size" type="number" min="1" max="32" value="6"></label>
+  <button id="redraw">Redraw</button>
+  <button id="flip">Flip all</button>
+  <span id="total"></span>
+</header>
+<div id="draws"></div>
+<script>
+  // Front, back, quantity. Keep equal to data/damage-tokens.csv.
+  const pairs = [
+    ['heavy', 'swept', 10], ['medium', 'swept', 6], ['heavy', 'medium', 10],
+    ['heavy', 'heavy', 2], ['light', 'heavy', 2], ['light', 'medium', 1], ['light', 'light', 1],
+  ];
+  const art = { heavy: 'damage', medium: 'damage-medium', light: 'damage-light', swept: 'swept' };
+  const src = face => '../web/public/assets/tokens/' + art[face] + '.webp';
+  const pool = pairs.flatMap(([front, back, n]) => Array.from({ length: n }, () => [front, back]));
+  const $ = id => document.getElementById(id);
+  let tokens = [];
+
+  // Each draw takes tokens from a full pool, without replacement. Each token lands on a random side.
+  function draw(size) {
+    const bag = [...pool];
+    return Array.from({ length: Math.min(size, bag.length) }, () => {
+      const faces = bag.splice(Math.floor(Math.random() * bag.length), 1)[0];
+      return { faces, up: Math.random() < 0.5 ? 0 : 1, flipped: false };
+    });
+  }
+  function paint(token) {
+    const face = token.faces[token.up];
+    token.el.classList.toggle('flipped', token.flipped);
+    token.el.querySelector('img').src = src(face);
+    token.el.querySelector('span').textContent = face;
+    token.el.title = token.faces.join(' / ');
+    const counts = {};
+    for (const t of tokens) counts[t.faces[t.up]] = (counts[t.faces[t.up]] || 0) + 1;
+    $('total').textContent = 'Showing: ' + ['heavy', 'medium', 'light', 'swept'].map(f => (counts[f] || 0) + ' ' + f).join(', ');
+  }
+  function flip(token) { token.up = 1 - token.up; token.flipped = !token.flipped; paint(token); }
+  function redraw() {
+    tokens = [];
+    $('draws').replaceChildren();
+    for (let i = 0; i < +$('count').value; i++) {
+      const box = document.createElement('div');
+      box.className = 'draw';
+      box.innerHTML = '<h2>Draw ' + (i + 1) + '</h2><div class="row"></div>';
+      for (const token of draw(+$('size').value)) {
+        token.el = document.createElement('div');
+        token.el.className = 'token';
+        token.el.innerHTML = '<img alt=""><span></span>';
+        token.el.onclick = () => flip(token);
+        box.lastChild.append(token.el);
+        tokens.push(token);
+      }
+      $('draws').append(box);
+    }
+    tokens.forEach(paint);
+  }
+  $('redraw').onclick = redraw;
+  $('flip').onclick = () => tokens.forEach(flip);
+  redraw();
+</script>

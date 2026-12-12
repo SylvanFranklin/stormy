@@ -1,0 +1,16 @@
+{
+  "paris": 10, "red": 2, "blue": 1, "green": 0,
+  "harbor": 5, "fresh": 4, "rank": 1, "near": -1.5, "noPort": -1, "burn": -0.4,
+  "storm": -12, "endStorm": -5, "before": -0.1,
+  "compare": 4, "acquire": 5, "raid": 3, "ally": -4,
+  "earlyWest": -0.15, "lateWest": -3.8, "lateStop": -6, "lastWest": -6,
+  "meeting": 3, "edge": 4, "prey": 2,
+  "challenge": 0.8, "advantage": 3, "defend": -3, "empty": -4, "loot": 2, "risk": -3,
+  "host": 5, "space": 3, "gifts": 1, "negotiate": 1, "influence": 10, "herald": 3,
+  "sack": -3, "prize": 7, "loss": -2, "wounded": -2, "enemy": 3, "safe": 3,
+  "westTime": -3, "shortfall": -4, "unguarded": 1, "bounty": 2, "counter": 4, "counterEdge": 1,
+  "unpaid": -2, "threat": -2, "recruit": 2, "rich": 2, "full": -2, "lateRaid": 2,
+  "soldier": 5, "gear": 5, "metal": 1.8,
+  "reserve": 0, "palaceFame": 0, "frontFace": 0, "garrison": 0, "commodity": 0, "merge": 0, "transfer": 0, "spend": 0,
+  "barter": 1, "oracle": 5
+}

@@ -1,0 +1,55 @@
+/* Shared colour and motion tokens. */
+:root {
+  --charcoal: var(--ui-charcoal);
+  --rule: var(--ui-rule);
+  --accent: var(--ui-accent);
+  --fame-color: var(--ui-fame-color);
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+}
+
+:root,
+:root .tabletop.dark-mode .settings-dialog,
+:root .tabletop.sea-paper .settings-dialog {
+  --paper: var(--ui-paper);
+  --paper-deep: var(--ui-paper-deep);
+  --ink: var(--ui-ink);
+  --ink-muted: var(--ui-ink-muted);
+}
+
+::selection { background: color-mix(in srgb, var(--accent), transparent 55%); color: inherit; }
+
+/* Buttons share one feel: a quick colour change and a slight press. Zero specificity
+   keeps positioned buttons (ships, gifts, cards) in control of their own transforms. */
+:where(button) {
+  color: #fff;
+  transition: background-color .15s ease, border-color .15s ease, color .15s ease, opacity .15s ease, filter .15s ease, transform .08s ease;
+}
+:where(button:not(:disabled):active) { transform: translateY(1px); }
+:where(button:disabled) { cursor: not-allowed; }
+
+:where(button:focus:not(:focus-visible)) { outline: none; }
+:where(:focus-visible) { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+dialog::backdrop { background: #0b0b0bd9; backdrop-filter: blur(2px); }
+dialog[open] { animation: dialog-in .2s var(--ease-out); }
+@keyframes dialog-in { from { opacity: 0; transform: translateY(8px) scale(.985); } }
+
+[data-flip]::after { content: "flip"; position: absolute; right: 0; top: 0; padding: 2px 5px; border-radius: 10px; background: var(--fame-color); color: white; font: bold 12px Arial, sans-serif; pointer-events: none; }
+[data-flip="storm"]::after { background: var(--phase-storm-dark); }
+
+/* Dark mode turns the cream surfaces near-black (the heavy gift colour) and dims
+   the wave pattern. The settings dialog keeps its own light-on-dark palette. */
+:root .tabletop.dark-mode {
+  --paper: var(--dark-paper);
+  --paper-deep: var(--dark-paper-deep);
+  --ink: var(--dark-ink);
+  --ink-muted: var(--dark-ink-muted);
+  background: linear-gradient(#000000b3, #000000b3), #c8deef url("/assets/sea-texture.webp") center / 459px auto repeat;
+  color: var(--ink);
+}
+/* With island borders hidden, cream surfaces take a pale blue close to the wave
+   pattern (average #c4def1) so panels blend into the sea. */
+:root .tabletop.sea-paper {
+  --paper: var(--sea-paper);
+  --paper-deep: var(--sea-paper-deep);
+}

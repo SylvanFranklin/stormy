@@ -1,0 +1,73 @@
+Die number,color,face,image,damage,,NOTES
+1,light blue,A,spear,2,,
+1,light blue,B,spear,3,,
+1,light blue,C,spear,4,,
+1,light blue,D,spear,5,,
+1,light blue,E,broken spear,2,,you made this with AI
+1,light blue,F,octopus spear,2,,This is Octopus with spear behind a circle with number. See PDF
+1,light red,A,spear,2,,
+1,light red,B,spear,3,,
+1,light red,C,spear,4,,
+1,light red,D,spear,5,,
+1,light red,E,broken spear,2,,you made this with AI
+1,light red,F,octopus spear,2,,This is Octopus with spear behind a circle with number. See PDF
+2,blue,A,sword,1,,
+2,blue,B,sword,2,,
+2,blue,C,sword,3,,
+2,blue,D,sword,4,,
+2,blue,E,broken sword,3,,you made this with AI
+2,blue,F,octopus sword,2,,This is Octopus with sword behind a circle with number. See PDF
+2,red,A,sword,1,,
+2,red,B,sword,2,,
+2,red,C,sword,3,,
+2,red,D,sword,4,,
+2,red,E,broken sword,3,,you made this with AI
+2,red,F,octopus sword,2,,This is Octopus with sword behind a circle with number. See PDF
+3,dark blue,A,knife,2,,
+3,dark blue,B,knife,2,,
+3,dark blue,C,fist,1,,
+3,dark blue,D,fist,2,,
+3,dark blue,E,fist,3,,
+3,dark blue,F,octopus,0,,
+3,dark red,A,knife,2,,
+3,dark red,B,knife,2,,
+3,dark red,C,fist,1,,
+3,dark red,D,fist,2,,
+3,dark red,E,fist,3,,
+3,dark red,F,octopus,0,,
+4,light blue,A,shield,2,,try removing spear from image using AI. SEE PDF
+4,light blue,B,shield,3,,
+4,light blue,C,shield,4,,
+4,light blue,D,shield,5,,
+4,light blue,E,broken shield,3,,you made this with AI
+4,light blue,F,octopus shield,4,,this is octopus with inset circle and number. SEE PDF
+4,light red,A,shield,2,,
+4,light red,B,shield,3,,
+4,light red,C,shield,4,,
+4,light red,D,shield,5,,
+4,light red,E,broken shield,3,,you made this with AI
+4,light red,F,octopus shield,4,,this is octopus with inset circle and number. SEE PDF
+5,blue,A,helmet,1,,
+5,blue,B,helmet,2,,
+5,blue,C,helmet,3,,
+5,blue,D,helmet,4,,
+5,blue,E,broken helmet,2,,you made this with AI
+5,blue,F,octopus helmet,3,,this is helmet with inset circle and number. SEE PDF
+5,red,A,helmet,1,,
+5,red,B,helmet,2,,
+5,red,C,helmet,3,,
+5,red,D,helmet,4,,
+5,red,E,broken helmet,2,,you made this with AI
+5,red,F,octopus helmet,3,,this is helmet with inset circle and number SEE PDF
+6,dark blue,A,breastplate,1,,
+6,dark blue,B,breastplate,1,,
+6,dark blue,C,breastplate,1,,
+6,dark blue,D,breastplate,2,,
+6,dark blue,E,breastplate,3,,
+6,dark blue,F,octopus,0,,
+6,dark red,A,breastplate,1,,
+6,dark red,B,breastplate,1,,
+6,dark red,C,breastplate,1,,
+6,dark red,D,breastplate,2,,
+6,dark red,E,breastplate,3,,
+6,dark red,F,octopus,0,,

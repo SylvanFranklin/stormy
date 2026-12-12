@@ -1,0 +1,37 @@
+[
+  {
+    "front": "heavy",
+    "back": "swept",
+    "quantity": 10
+  },
+  {
+    "front": "medium",
+    "back": "swept",
+    "quantity": 6
+  },
+  {
+    "front": "heavy",
+    "back": "medium",
+    "quantity": 10
+  },
+  {
+    "front": "heavy",
+    "back": "heavy",
+    "quantity": 2
+  },
+  {
+    "front": "light",
+    "back": "heavy",
+    "quantity": 2
+  },
+  {
+    "front": "light",
+    "back": "medium",
+    "quantity": 1
+  },
+  {
+    "front": "light",
+    "back": "light",
+    "quantity": 1
+  }
+]

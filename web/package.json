@@ -1,0 +1,30 @@
+{
+  "name": "stormy-seas-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "build": "vite build && node scripts/compress-build.js",
+    "start": "node server.js",
+    "server": "node --watch server.js",
+    "dev:client": "vite --host",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.js",
+    "benchmark:rooms": "node --import tsx scripts/benchmark-rooms.js",
+    "benchmark:swap": "node scripts/benchmark-swap.js"
+  },
+  "dependencies": {
+    "@sveltejs/vite-plugin-svelte": "^5.0.0",
+    "effect": "^4.1.2",
+    "svelte": "^5.0.0",
+    "vite": "^6.0.0",
+    "ws": "^8.18.0",
+    "tsx": "^4.23.15"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/ws": "^8.18.2",
+    "playwright-core": "^1.65.2",
+    "typescript": "^7.0.2"
+  }
+}

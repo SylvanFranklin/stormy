@@ -1,0 +1,12 @@
+name,Weapon,Armor,fame 1,Exhaust Rate,Attack Value,Defense Value
+COMMON THORAX,,1.0,2.0,1.0,,
+UNCOMMON THORAX,,1.0,3.0,1.0,,
+SHIELD,,2.0,2.0,2.0,,
+,,,2.0,2.0,,
+HELMET,,1.0,2.0,2.0,,
+UNCOMMON SPEAR,,2.0,2.0,3.0,[2d6],
+IRON KNIFE,1,,1.0,1.0,,
+SWORDS,1,,3.0,1.0,,
+SWORD,1,,2.0,2.0,,
+SILVER-HILTED SWORD,1,,3.0,2.0,,
+AXE,1,,2.0,3.0,,

@@ -1,0 +1,93 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { withServer, send, receive } from './helpers/server.js';
+import { interactionState } from '../src/interaction-state.ts';
+import { highlightedThemeSchedule } from '../src/theme-implementation.ts';
+
+const card='/cards/theme/019-doldrums.webp', zeus='/cards/theme/031-will-of-zeus.webp', zeus2='/cards/theme/032-will-of-zeus.webp';
+test('Will of Zeus response state and schedule are visible only to waiting holders', () => {
+  const game={zeusResponse:{players:['red','green'],passed:['green']}};
+  assert.equal(interactionState({game},'red'), 'zeus-response');
+  assert.equal(interactionState({game},'green'), 'waiting');
+  assert.equal(interactionState({game},'blue'), 'waiting');
+  assert.equal(highlightedThemeSchedule(zeus,game,{},'red'), 'theme');
+  assert.equal(highlightedThemeSchedule(zeus,game,{},'green'), null);
+});
+test('Will of Zeus pauses Theme Cards until every holder passes or one cancels', async () => {
+  const players=Object.fromEntries([['blue',[card]],['red',[zeus]],['green',[zeus2]]].map(([color,themeHand])=>[color,{voyageHand:[],themeHand,cargo:[],voyageSeas:[],voyageThemePending:true}]));
+  const room={boardVersion:2,themeCatalogVersion:6,pieces:{},decks:{theme:{draw:['replacement'],discard:[]}},lobby:{started:true,seats:['blue','red','green'].map(color=>({color,name:color,token:color}))},game:{turn:1,season:'winter',phase:'pre-voyage',activePlayer:'blue',playerOrder:['blue','red','green'],preVoyageQueue:['blue'],preVoyageFirst:'blue',players,helens:[]}};
+  const dice=structuredClone(room); dice.log=[]; Object.assign(dice.game,{phase:'hospitality',encounterStep:'hosting',palaceChoice:'hospitality',encounter:{drawPending:true,contestRoll:[3,4],rank:2}}); dice.game.players.blue.themeHand=[zeus2]; dice.game.players.green.themeHand=[];
+  const storm=structuredClone(room); Object.assign(storm.game,{phase:'voyage',stormResponse:{players:['blue'],passed:[],actor:'blue',ignoreStorm:false,action:{type:'choose-storm-order',choice:'before'}}}); storm.game.players.blue.themeHand=['/cards/theme/039-storm-reverses.webp']; storm.game.players.green.themeHand=[];
+  // A staged voyage round, so the saved pre-voyage phase reopens as the window before week 1.
+  const windowRoom=structuredClone(room); Object.assign(windowRoom.game,{roundPhase:'voyage',voyageStage:'select',voyageCommitted:{},voyageResolution:[]});
+  const solo=structuredClone(windowRoom); solo.lobby.solo=true; solo.lobby.seats=[solo.lobby.seats[0]];
+  const overboard=structuredClone(room), overboardCard='/cards/theme/042-man-overboard.webp';
+  overboard.log=[]; overboard.decks.experts={draw:[],discard:[]};
+  overboard.game.phase='voyage'; overboard.game.players.blue.cargo=[{id:'expert1',kind:'expert',front:'/experts/test.webp',slot:'expert-1'}];
+  overboard.game.players.red.themeHand=[overboardCard]; overboard.game.players.green.themeHand=[zeus2];
+  const encounter={stage:'result',sea:'test',water:{shade:'dark'},modifier:null,roll:{dice:[1,1],difference:0,modifiers:[],total:0},tokens:[],damageIds:[]};
+  overboard.game.stormEncounter=structuredClone(encounter);
+  overboard.game.stormGroup={stage:'preparing',players:{blue:structuredClone(encounter),red:structuredClone(encounter)},order:['blue','red'],activePlayer:'blue',step:0};
+  const overboardToken=structuredClone(overboard); overboardToken.game.players.blue.cargo=[];
+  await withServer({rooms:{pass:windowRoom,cancel:structuredClone(windowRoom),counter:structuredClone(windowRoom),normal:structuredClone(windowRoom),dice,storm,solo,overboard,overboardToken}}, async server => {
+    let sockets=[];
+    async function connect(roomId) { for(const color of ['blue','red','green']) sockets.push((await server.open(`room=${roomId}&token=${color}`)).socket); }
+    async function action(index,body) { const pending=sockets.map(ws=>receive(ws)); sockets[index].send(JSON.stringify(body)); return Promise.all(pending); }
+    function close() { for(const socket of sockets) socket.terminate(); sockets=[]; }
+    await connect('pass');
+    let state=(await action(0,{type:'play-theme',path:card}))[0];
+    assert.deepEqual(state.game.zeusResponse.players,['red','green']); assert.equal(state.game.zeusResponse.card,card); assert.equal(state.game.zeusResponse.action,undefined);
+    assert.equal(state.game.doldrums,undefined); assert.equal(state.game.voyageStage,'inter-voyage'); assert.equal(state.game.preVoyage,true); assert.deepEqual(state.game.players.blue.themeHand,[card]);
+    state=(await action(2,{type:'pass-zeus-response'}))[2]; assert.deepEqual(state.game.zeusResponse.passed,['green']); assert.equal(state.game.doldrums,undefined);
+    state=(await action(1,{type:'pass-zeus-response'}))[0]; assert.equal(state.game.zeusResponse,undefined); assert.equal(state.game.doldrums,true); assert.equal(state.game.voyageStage,'select'); assert.deepEqual(state.decks.theme.discard,[card]);
+    close(); await connect('cancel');
+    await action(0,{type:'play-theme',path:card});
+    let updates=await action(1,{type:'cancel-with-zeus'}); assert.equal(updates[0].game.zeusResponse.card,zeus);
+    updates=await action(2,{type:'pass-zeus-response'}); state=updates[0];
+    assert.equal(state.game.zeusResponse.acknowledgment,true); assert.equal(state.game.zeusResponse.actor,'red'); assert.equal(state.game.zeusResponse.card,zeus); assert.deepEqual(state.game.zeusResponse.players,['blue']); assert.equal(state.game.voyageStage,'inter-voyage');
+    updates=await action(0,{type:'continue-zeus-cancellation'}); state=updates[0];
+    assert.equal(state.game.zeusResponse,undefined); assert.equal(state.game.doldrums,undefined); assert.equal(state.game.voyageStage,'select'); assert.deepEqual(state.game.players.blue.themeHand,['replacement']); assert.deepEqual(state.decks.theme.discard,[card,zeus]);
+    assert.deepEqual(updates[1].game.players.red.themeHand,[]); assert.deepEqual(updates[2].game.players.green.themeHand,[zeus2]);
+    close(); await connect('counter'); await action(0,{type:'play-theme',path:card}); await action(1,{type:'cancel-with-zeus'});
+    updates=await action(2,{type:'cancel-with-zeus'}); assert.equal(updates[0].game.zeusResponse.acknowledgment,true); assert.deepEqual(updates[0].game.zeusResponse.players,['red']);
+    updates=await action(1,{type:'continue-zeus-cancellation'}); assert.equal(updates[0].game.doldrums,true); assert.deepEqual(updates[1].game.players.red.themeHand,['replacement']);
+    close(); await connect('normal'); await action(0,{type:'play-theme',path:card});
+    updates=await action(2,{type:'play-theme',path:zeus2}); assert.equal(updates[0].game.zeusResponse.card,zeus2);
+    updates=await action(1,{type:'pass-zeus-response'}); assert.equal(updates[0].game.zeusResponse.acknowledgment,true);
+    updates=await action(0,{type:'continue-zeus-cancellation'}); assert.equal(updates[0].game.doldrums,undefined); assert.deepEqual(updates[0].game.players.blue.themeHand,['replacement']);
+    close(); await connect('dice');
+    state=(await action(0,{type:'play-dice-theme',path:zeus2,target:'blue',index:0,delta:2}))[0];
+    assert.deepEqual(state.game.encounter.contestRoll,[3,4]); assert.deepEqual(state.game.zeusResponse.players,['red']);
+    state=(await action(1,{type:'pass-zeus-response'}))[0]; assert.deepEqual(state.game.encounter.contestRoll,[5,4]);
+    close(); await connect('storm');
+    const reverse='/cards/theme/039-storm-reverses.webp';
+    state=(await action(0,{type:'play-theme',path:reverse}))[0]; assert.equal(state.game.stormReversed,undefined); assert.equal(state.game.zeusResponse.card,reverse);
+    state=(await action(1,{type:'pass-zeus-response'}))[0]; assert.equal(state.game.stormResponse.playedCard.card,reverse);
+    state=(await action(0,{type:'continue-storm-card'}))[0]; assert.equal(state.game.stormReversed,true); assert.ok(state.game.stormResponse);
+    close(); await connect('overboard');
+    updates=await action(1,{type:'play-man-overboard',path:overboardCard,target:'blue',id:'expert1'});
+    assert.equal(updates[2].game.zeusResponse.card,overboardCard);
+    assert.equal(updates[0].game.players.blue.cargo.length,1);
+    updates=await action(2,{type:'pass-zeus-response'});
+    assert.equal(updates[0].game.zeusResponse,undefined);
+    assert.equal(updates[0].game.players.blue.cargo.length,0);
+    assert.equal(updates[2].decks.experts.discard.length,1);
+    assert.deepEqual(updates[2].game.stormEncounter,updates[2].game.stormGroup.players.blue);
+    assert.deepEqual(updates[2].decks.theme.discard,[overboardCard]);
+    close(); await connect('overboardToken');
+    await action(1,{type:'play-man-overboard',path:overboardCard,target:'blue'});
+    updates=await action(2,{type:'pass-zeus-response'});
+    assert.equal(updates[2].game.stormEncounter.tokens.length,1);
+    assert.deepEqual(updates[2].game.stormEncounter,updates[2].game.stormGroup.players.blue);
+    close();
+    let soloSocket=(await server.open('room=solo&token=blue')).socket; sockets.push(soloSocket);
+    const soloAction=body=>send(soloSocket,body);
+    state=await soloAction({type:'play-theme',path:card}); assert.deepEqual(state.game.zeusResponse.players,['red','green']); assert.deepEqual(state.game.players.red.themeHand,[zeus]);
+    soloSocket.terminate(); sockets=[]; const reopened=await server.open('room=solo&token=blue'); soloSocket=reopened.socket; sockets.push(soloSocket);
+    state=reopened.initial; assert.equal(state.game.zeusResponse.card,card); assert.deepEqual(state.game.players.red.themeHand,[zeus]);
+    state=await soloAction({type:'pass-zeus-response'}); assert.deepEqual(state.game.players.green.themeHand,[zeus2]);
+    state=await soloAction({type:'cancel-with-zeus'}); assert.equal(state.game.zeusResponse.card,zeus2);
+    state=await soloAction({type:'pass-zeus-response'}); assert.equal(state.game.zeusResponse.acknowledgment,true);
+    state=await soloAction({type:'continue-zeus-cancellation'}); assert.equal(state.game.zeusResponse,undefined); assert.deepEqual(state.game.players.blue.themeHand,['replacement']);
+  });
+});

@@ -1,0 +1,578 @@
+[
+  {
+    "die": 1,
+    "color": "light red",
+    "face": "A",
+    "image": "spear",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-1-light-red-a.png"
+  },
+  {
+    "die": 1,
+    "color": "light red",
+    "face": "B",
+    "image": "spear",
+    "damage": 3,
+    "path": "/assets/combat-dice/die-1-light-red-b.png"
+  },
+  {
+    "die": 1,
+    "color": "light red",
+    "face": "C",
+    "image": "spear",
+    "damage": 4,
+    "path": "/assets/combat-dice/die-1-light-red-c.png"
+  },
+  {
+    "die": 1,
+    "color": "light red",
+    "face": "D",
+    "image": "spear",
+    "damage": 5,
+    "path": "/assets/combat-dice/die-1-light-red-d.png"
+  },
+  {
+    "die": 1,
+    "color": "light red",
+    "face": "E",
+    "image": "broken spear",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-1-light-red-e.png"
+  },
+  {
+    "die": 1,
+    "color": "light red",
+    "face": "F",
+    "image": "octopus spear",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-1-light-red-f.png"
+  },
+  {
+    "die": 1,
+    "color": "light blue",
+    "face": "A",
+    "image": "spear",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-1-light-blue-a.png"
+  },
+  {
+    "die": 1,
+    "color": "light blue",
+    "face": "B",
+    "image": "spear",
+    "damage": 3,
+    "path": "/assets/combat-dice/die-1-light-blue-b.png"
+  },
+  {
+    "die": 1,
+    "color": "light blue",
+    "face": "C",
+    "image": "spear",
+    "damage": 4,
+    "path": "/assets/combat-dice/die-1-light-blue-c.png"
+  },
+  {
+    "die": 1,
+    "color": "light blue",
+    "face": "D",
+    "image": "spear",
+    "damage": 5,
+    "path": "/assets/combat-dice/die-1-light-blue-d.png"
+  },
+  {
+    "die": 1,
+    "color": "light blue",
+    "face": "E",
+    "image": "broken spear",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-1-light-blue-e.png"
+  },
+  {
+    "die": 1,
+    "color": "light blue",
+    "face": "F",
+    "image": "octopus spear",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-1-light-blue-f.png"
+  },
+  {
+    "die": 2,
+    "color": "red",
+    "face": "A",
+    "image": "sword",
+    "damage": 1,
+    "path": "/assets/combat-dice/die-2-red-a.png"
+  },
+  {
+    "die": 2,
+    "color": "red",
+    "face": "B",
+    "image": "sword",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-2-red-b.png"
+  },
+  {
+    "die": 2,
+    "color": "red",
+    "face": "C",
+    "image": "sword",
+    "damage": 3,
+    "path": "/assets/combat-dice/die-2-red-c.png"
+  },
+  {
+    "die": 2,
+    "color": "red",
+    "face": "D",
+    "image": "sword",
+    "damage": 4,
+    "path": "/assets/combat-dice/die-2-red-d.png"
+  },
+  {
+    "die": 2,
+    "color": "red",
+    "face": "E",
+    "image": "broken sword",
+    "damage": 3,
+    "path": "/assets/combat-dice/die-2-red-e.png"
+  },
+  {
+    "die": 2,
+    "color": "red",
+    "face": "F",
+    "image": "octopus sword",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-2-red-f.png"
+  },
+  {
+    "die": 2,
+    "color": "blue",
+    "face": "A",
+    "image": "sword",
+    "damage": 1,
+    "path": "/assets/combat-dice/die-2-blue-a.png"
+  },
+  {
+    "die": 2,
+    "color": "blue",
+    "face": "B",
+    "image": "sword",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-2-blue-b.png"
+  },
+  {
+    "die": 2,
+    "color": "blue",
+    "face": "C",
+    "image": "sword",
+    "damage": 3,
+    "path": "/assets/combat-dice/die-2-blue-c.png"
+  },
+  {
+    "die": 2,
+    "color": "blue",
+    "face": "D",
+    "image": "sword",
+    "damage": 4,
+    "path": "/assets/combat-dice/die-2-blue-d.png"
+  },
+  {
+    "die": 2,
+    "color": "blue",
+    "face": "E",
+    "image": "broken sword",
+    "damage": 3,
+    "path": "/assets/combat-dice/die-2-blue-e.png"
+  },
+  {
+    "die": 2,
+    "color": "blue",
+    "face": "F",
+    "image": "octopus sword",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-2-blue-f.png"
+  },
+  {
+    "die": 3,
+    "color": "dark red",
+    "face": "A",
+    "image": "knife",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-3-dark-red-a.png"
+  },
+  {
+    "die": 3,
+    "color": "dark red",
+    "face": "B",
+    "image": "knife",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-3-dark-red-b.png"
+  },
+  {
+    "die": 3,
+    "color": "dark red",
+    "face": "C",
+    "image": "fist",
+    "damage": 1,
+    "path": "/assets/combat-dice/die-3-dark-red-c.png"
+  },
+  {
+    "die": 3,
+    "color": "dark red",
+    "face": "D",
+    "image": "fist",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-3-dark-red-d.png"
+  },
+  {
+    "die": 3,
+    "color": "dark red",
+    "face": "E",
+    "image": "fist",
+    "damage": 3,
+    "path": "/assets/combat-dice/die-3-dark-red-e.png"
+  },
+  {
+    "die": 3,
+    "color": "dark red",
+    "face": "F",
+    "image": "octopus",
+    "damage": 0,
+    "path": "/assets/combat-dice/die-3-dark-red-f.png"
+  },
+  {
+    "die": 3,
+    "color": "dark blue",
+    "face": "A",
+    "image": "knife",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-3-dark-blue-a.png"
+  },
+  {
+    "die": 3,
+    "color": "dark blue",
+    "face": "B",
+    "image": "knife",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-3-dark-blue-b.png"
+  },
+  {
+    "die": 3,
+    "color": "dark blue",
+    "face": "C",
+    "image": "fist",
+    "damage": 1,
+    "path": "/assets/combat-dice/die-3-dark-blue-c.png"
+  },
+  {
+    "die": 3,
+    "color": "dark blue",
+    "face": "D",
+    "image": "fist",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-3-dark-blue-d.png"
+  },
+  {
+    "die": 3,
+    "color": "dark blue",
+    "face": "E",
+    "image": "fist",
+    "damage": 3,
+    "path": "/assets/combat-dice/die-3-dark-blue-e.png"
+  },
+  {
+    "die": 3,
+    "color": "dark blue",
+    "face": "F",
+    "image": "octopus",
+    "damage": 0,
+    "path": "/assets/combat-dice/die-3-dark-blue-f.png"
+  },
+  {
+    "die": 4,
+    "color": "light blue",
+    "face": "A",
+    "image": "shield",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-4-light-blue-a.png"
+  },
+  {
+    "die": 4,
+    "color": "light blue",
+    "face": "B",
+    "image": "shield",
+    "damage": 3,
+    "path": "/assets/combat-dice/die-4-light-blue-b.png"
+  },
+  {
+    "die": 4,
+    "color": "light blue",
+    "face": "C",
+    "image": "shield",
+    "damage": 4,
+    "path": "/assets/combat-dice/die-4-light-blue-c.png"
+  },
+  {
+    "die": 4,
+    "color": "light blue",
+    "face": "D",
+    "image": "shield",
+    "damage": 5,
+    "path": "/assets/combat-dice/die-4-light-blue-d.png"
+  },
+  {
+    "die": 4,
+    "color": "light blue",
+    "face": "E",
+    "image": "broken shield",
+    "damage": 3,
+    "path": "/assets/combat-dice/die-4-light-blue-e.png"
+  },
+  {
+    "die": 4,
+    "color": "light blue",
+    "face": "F",
+    "image": "octopus shield",
+    "damage": 4,
+    "path": "/assets/combat-dice/die-4-light-blue-f.png"
+  },
+  {
+    "die": 4,
+    "color": "light red",
+    "face": "A",
+    "image": "shield",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-4-light-red-a.png"
+  },
+  {
+    "die": 4,
+    "color": "light red",
+    "face": "B",
+    "image": "shield",
+    "damage": 3,
+    "path": "/assets/combat-dice/die-4-light-red-b.png"
+  },
+  {
+    "die": 4,
+    "color": "light red",
+    "face": "C",
+    "image": "shield",
+    "damage": 4,
+    "path": "/assets/combat-dice/die-4-light-red-c.png"
+  },
+  {
+    "die": 4,
+    "color": "light red",
+    "face": "D",
+    "image": "shield",
+    "damage": 5,
+    "path": "/assets/combat-dice/die-4-light-red-d.png"
+  },
+  {
+    "die": 4,
+    "color": "light red",
+    "face": "E",
+    "image": "broken shield",
+    "damage": 3,
+    "path": "/assets/combat-dice/die-4-light-red-e.png"
+  },
+  {
+    "die": 4,
+    "color": "light red",
+    "face": "F",
+    "image": "octopus shield",
+    "damage": 4,
+    "path": "/assets/combat-dice/die-4-light-red-f.png"
+  },
+  {
+    "die": 5,
+    "color": "blue",
+    "face": "A",
+    "image": "helmet",
+    "damage": 1,
+    "path": "/assets/combat-dice/die-5-blue-a.png"
+  },
+  {
+    "die": 5,
+    "color": "blue",
+    "face": "B",
+    "image": "helmet",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-5-blue-b.png"
+  },
+  {
+    "die": 5,
+    "color": "blue",
+    "face": "C",
+    "image": "helmet",
+    "damage": 3,
+    "path": "/assets/combat-dice/die-5-blue-c.png"
+  },
+  {
+    "die": 5,
+    "color": "blue",
+    "face": "D",
+    "image": "helmet",
+    "damage": 4,
+    "path": "/assets/combat-dice/die-5-blue-d.png"
+  },
+  {
+    "die": 5,
+    "color": "blue",
+    "face": "E",
+    "image": "broken helmet",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-5-blue-e.png"
+  },
+  {
+    "die": 5,
+    "color": "blue",
+    "face": "F",
+    "image": "octopus helmet",
+    "damage": 3,
+    "path": "/assets/combat-dice/die-5-blue-f.png"
+  },
+  {
+    "die": 5,
+    "color": "red",
+    "face": "A",
+    "image": "helmet",
+    "damage": 1,
+    "path": "/assets/combat-dice/die-5-red-a.png"
+  },
+  {
+    "die": 5,
+    "color": "red",
+    "face": "B",
+    "image": "helmet",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-5-red-b.png"
+  },
+  {
+    "die": 5,
+    "color": "red",
+    "face": "C",
+    "image": "helmet",
+    "damage": 3,
+    "path": "/assets/combat-dice/die-5-red-c.png"
+  },
+  {
+    "die": 5,
+    "color": "red",
+    "face": "D",
+    "image": "helmet",
+    "damage": 4,
+    "path": "/assets/combat-dice/die-5-red-d.png"
+  },
+  {
+    "die": 5,
+    "color": "red",
+    "face": "E",
+    "image": "broken helmet",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-5-red-e.png"
+  },
+  {
+    "die": 5,
+    "color": "red",
+    "face": "F",
+    "image": "octopus helmet",
+    "damage": 3,
+    "path": "/assets/combat-dice/die-5-red-f.png"
+  },
+  {
+    "die": 6,
+    "color": "dark blue",
+    "face": "A",
+    "image": "breastplate",
+    "damage": 1,
+    "path": "/assets/combat-dice/die-6-dark-blue-a.png"
+  },
+  {
+    "die": 6,
+    "color": "dark blue",
+    "face": "B",
+    "image": "breastplate",
+    "damage": 1,
+    "path": "/assets/combat-dice/die-6-dark-blue-b.png"
+  },
+  {
+    "die": 6,
+    "color": "dark blue",
+    "face": "C",
+    "image": "breastplate",
+    "damage": 1,
+    "path": "/assets/combat-dice/die-6-dark-blue-c.png"
+  },
+  {
+    "die": 6,
+    "color": "dark blue",
+    "face": "D",
+    "image": "breastplate",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-6-dark-blue-d.png"
+  },
+  {
+    "die": 6,
+    "color": "dark blue",
+    "face": "E",
+    "image": "breastplate",
+    "damage": 3,
+    "path": "/assets/combat-dice/die-6-dark-blue-e.png"
+  },
+  {
+    "die": 6,
+    "color": "dark blue",
+    "face": "F",
+    "image": "octopus",
+    "damage": 0,
+    "path": "/assets/combat-dice/die-6-dark-blue-f.png"
+  },
+  {
+    "die": 6,
+    "color": "dark red",
+    "face": "A",
+    "image": "breastplate",
+    "damage": 1,
+    "path": "/assets/combat-dice/die-6-dark-red-a.png"
+  },
+  {
+    "die": 6,
+    "color": "dark red",
+    "face": "B",
+    "image": "breastplate",
+    "damage": 1,
+    "path": "/assets/combat-dice/die-6-dark-red-b.png"
+  },
+  {
+    "die": 6,
+    "color": "dark red",
+    "face": "C",
+    "image": "breastplate",
+    "damage": 1,
+    "path": "/assets/combat-dice/die-6-dark-red-c.png"
+  },
+  {
+    "die": 6,
+    "color": "dark red",
+    "face": "D",
+    "image": "breastplate",
+    "damage": 2,
+    "path": "/assets/combat-dice/die-6-dark-red-d.png"
+  },
+  {
+    "die": 6,
+    "color": "dark red",
+    "face": "E",
+    "image": "breastplate",
+    "damage": 3,
+    "path": "/assets/combat-dice/die-6-dark-red-e.png"
+  },
+  {
+    "die": 6,
+    "color": "dark red",
+    "face": "F",
+    "image": "octopus",
+    "damage": 0,
+    "path": "/assets/combat-dice/die-6-dark-red-f.png"
+  }
+]

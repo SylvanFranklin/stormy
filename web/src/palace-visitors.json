@@ -1,0 +1,78 @@
+{
+  "house-of-mopsos": {
+    "angle": -175,
+    "distance": 69.5
+  },
+  "nerabos": {
+    "angle": -15,
+    "distance": 69.5
+  },
+  "ura": {
+    "angle": 175,
+    "distance": 47.6
+  },
+  "awarna": {
+    "angle": 145,
+    "distance": 69.5
+  },
+  "ugarit": {
+    "angle": -60,
+    "distance": 58.5
+  },
+  "lapethos": {
+    "angle": 20,
+    "distance": 69.5
+  },
+  "enkomi": {
+    "angle": 100,
+    "distance": 47.6
+  },
+  "byblos": {
+    "angle": -115,
+    "distance": 47.6
+  },
+  "kition": {
+    "angle": 125,
+    "distance": 47.6
+  },
+  "paphos": {
+    "angle": -135,
+    "distance": 47.6
+  },
+  "kourion": {
+    "angle": 105,
+    "distance": 47.6
+  },
+  "sidon": {
+    "angle": -70,
+    "distance": 69.5
+  },
+  "tyre": {
+    "angle": -60,
+    "distance": 47.6
+  },
+  "ashdod": {
+    "angle": -55,
+    "distance": 69.5
+  },
+  "libya": {
+    "angle": 20,
+    "distance": 47.6
+  },
+  "askalon": {
+    "angle": 0,
+    "distance": 58.5
+  },
+  "kanopos": {
+    "angle": 0,
+    "distance": 47.6
+  },
+  "thebes": {
+    "angle": -90,
+    "distance": 47.6
+  },
+  "pelusium": {
+    "angle": -55,
+    "distance": 47.6
+  }
+}
